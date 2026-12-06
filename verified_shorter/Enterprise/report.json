@@ -1,0 +1,12 @@
+{
+  "case": "Enterprise",
+  "total": 1472,
+  "starting_correct": 1379,
+  "correct": 1379,
+  "starting_moves": 7624,
+  "moves": 7620,
+  "moves_saved": 4,
+  "attempts": 219,
+  "fitness": -0.9071629107981222,
+  "esa_verified": true
+}

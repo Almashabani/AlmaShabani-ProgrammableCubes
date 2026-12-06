@@ -1,0 +1,12 @@
+{
+  "case": "JWST",
+  "total": 643,
+  "starting_correct": 578,
+  "correct": 578,
+  "starting_moves": 3494,
+  "moves": 3488,
+  "moves_saved": 6,
+  "attempts": 654,
+  "fitness": -0.8533867851851852,
+  "esa_verified": true
+}

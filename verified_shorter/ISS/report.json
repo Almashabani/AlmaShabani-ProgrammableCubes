@@ -1,0 +1,12 @@
+{
+  "case": "ISS",
+  "total": 148,
+  "starting_correct": 148,
+  "correct": 148,
+  "starting_moves": 485,
+  "moves": 485,
+  "moves_saved": 0,
+  "attempts": 136,
+  "fitness": -0.9894503233392122,
+  "esa_verified": true
+}
