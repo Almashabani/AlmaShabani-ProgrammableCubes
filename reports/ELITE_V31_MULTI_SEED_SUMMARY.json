@@ -1,0 +1,47 @@
+{
+    "version": "Elite ILS V3.1",
+    "case": "Enterprise",
+    "starting_correct": 1406,
+    "best_correct": 1418,
+    "total_gain": 12,
+    "moves": 8655,
+    "fitness": -0.9400037558685447,
+    "completed_seeds": 5,
+    "history": [{
+            "seed": 5211,
+            "correct": 1409,
+            "gain": 3,
+            "moves": 8231,
+            "fitness": -0.9326916744913928
+        },
+        {
+            "seed": 5212,
+            "correct": 1411,
+            "gain": 2,
+            "moves": 8356,
+            "fitness": -0.9342722691705792
+        },
+        {
+            "seed": 5213,
+            "correct": 1414,
+            "gain": 3,
+            "moves": 8505,
+            "fitness": -0.9366985915492958
+        },
+        {
+            "seed": 5214,
+            "correct": 1416,
+            "gain": 2,
+            "moves": 8597,
+            "fitness": -0.9383266979655713
+        },
+        {
+            "seed": 5215,
+            "correct": 1418,
+            "gain": 2,
+            "moves": 8655,
+            "fitness": -0.9400037558685447
+        }
+    ],
+    "elapsed_seconds": 3918.780088724001
+}

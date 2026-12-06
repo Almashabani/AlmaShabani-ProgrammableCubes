@@ -1,0 +1,57 @@
+{
+    "version": "ILS V2 Multi-Seed",
+    "case": "Enterprise",
+    "starting_correct": 1389,
+    "best_correct": 1403,
+    "cubes_gained": 14,
+    "best_moves": 8022,
+    "best_fitness": -0.9277108920187793,
+    "completed_seeds": 5,
+    "history": [{
+            "seed": 5202,
+            "starting_correct": 1389,
+            "correct": 1395,
+            "gain": 6,
+            "moves": 7871,
+            "fitness": -0.9208860406885759,
+            "trials": 66
+        },
+        {
+            "seed": 5203,
+            "starting_correct": 1395,
+            "correct": 1399,
+            "gain": 4,
+            "moves": 7943,
+            "fitness": -0.9243035054773084,
+            "trials": 100
+        },
+        {
+            "seed": 5204,
+            "starting_correct": 1399,
+            "correct": 1400,
+            "gain": 1,
+            "moves": 7967,
+            "fitness": -0.9251492331768388,
+            "trials": 100
+        },
+        {
+            "seed": 5205,
+            "starting_correct": 1400,
+            "correct": 1402,
+            "gain": 2,
+            "moves": 8000,
+            "fitness": -0.9268622848200313,
+            "trials": 100
+        },
+        {
+            "seed": 5206,
+            "starting_correct": 1402,
+            "correct": 1403,
+            "gain": 1,
+            "moves": 8022,
+            "fitness": -0.9277108920187793,
+            "trials": 100
+        }
+    ],
+    "elapsed_seconds": 2628.7734758009997
+}

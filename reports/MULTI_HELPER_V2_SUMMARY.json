@@ -1,0 +1,68 @@
+{
+    "version": "Multi-Helper V2",
+    "case": "Enterprise",
+    "starting_correct": 1384,
+    "best_correct": 1384,
+    "best_moves": 7707,
+    "best_fitness": -0.9114390610328639,
+    "cubes_gained": 0,
+    "history": [{
+            "pass": 1,
+            "profile": "Standard Search",
+            "improved": false,
+            "result": {
+                "correct": 1384,
+                "moves": 7707,
+                "fitness": -0.9114390610328639,
+                "statistics": {
+                    "targets": 2,
+                    "beam_states": 98,
+                    "helper_actions": 2288,
+                    "openings": 301,
+                    "bfs_searches": 389,
+                    "routes_found": 0,
+                    "improvements": 0
+                }
+            }
+        },
+        {
+            "pass": 2,
+            "profile": "Deep Search",
+            "improved": false,
+            "result": {
+                "correct": 1384,
+                "moves": 7707,
+                "fitness": -0.9114390610328639,
+                "statistics": {
+                    "targets": 2,
+                    "beam_states": 245,
+                    "helper_actions": 6604,
+                    "openings": 903,
+                    "bfs_searches": 1545,
+                    "routes_found": 0,
+                    "improvements": 0
+                }
+            }
+        },
+        {
+            "pass": 3,
+            "profile": "Wide Coordinated Search",
+            "improved": false,
+            "result": {
+                "correct": 1384,
+                "moves": 7707,
+                "fitness": -0.9114390610328639,
+                "statistics": {
+                    "targets": 2,
+                    "beam_states": 305,
+                    "helper_actions": 11676,
+                    "openings": 1085,
+                    "bfs_searches": 1961,
+                    "routes_found": 0,
+                    "improvements": 0
+                }
+            }
+        }
+    ],
+    "elapsed_seconds": 552.8603926669998
+}
