@@ -1,0 +1,3 @@
+# Algorithm design
+
+The shared Problem model reads typed cube positions, targets and command constraints. V5.17 constructs solutions using macro routing, pair repair and placement/command optimization. Gamma.4.2 selects incorrect cubes, tests articulation and geometry constraints, moves helpers, routes via BFS, reconstructs and retains elite alternatives. Final loop erasure and path replacement preserve the labeled final state. Independent replay and the bundled ESA evaluator check accepted command sequences. See ALGORITHMIC_ANALYSIS.md for complexity. The final published solutions reflect cumulative experiments, not one fresh invocation.
