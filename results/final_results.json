@@ -1,0 +1,53 @@
+{
+    "project": "ESA SpOC3 Programmable Cubes",
+    "version": "Universal Solver Final",
+    "records": [{
+            "case": "ISS",
+            "correct": 148,
+            "total": 148,
+            "accuracy": 100.0,
+            "starting_moves": 485,
+            "moves": 485,
+            "moves_saved": 0,
+            "loops_removed": 0,
+            "starting_fitness": -0.9894503233392123,
+            "fitness": -0.9894503233392122,
+            "esa": "PASSED"
+        },
+        {
+            "case": "JWST",
+            "correct": 608,
+            "total": 643,
+            "accuracy": 94.55676516329704,
+            "starting_moves": 4551,
+            "moves": 4551,
+            "moves_saved": 0,
+            "loops_removed": 0,
+            "starting_fitness": -0.9083237555555557,
+            "fitness": -0.9083237555555557,
+            "esa": "PASSED"
+        },
+        {
+            "case": "Enterprise",
+            "correct": 1446,
+            "total": 1472,
+            "accuracy": 98.2336956521739,
+            "starting_moves": 9938,
+            "moves": 9938,
+            "moves_saved": 0,
+            "loops_removed": 0,
+            "starting_fitness": -0.9628044444444445,
+            "fitness": -0.9628044444444445,
+            "esa": "PASSED"
+        }
+    ],
+    "total_correct": 2202,
+    "total_cubes": 2263,
+    "remaining_cubes": 61,
+    "total_moves": 14974,
+    "accuracy": 97.3044631020769,
+    "fitness_sum": -2.8605785233392123,
+    "average_fitness": -0.9535261744464041,
+    "commands_saved": 0,
+    "esa_verification": "ALL PASSED"
+}

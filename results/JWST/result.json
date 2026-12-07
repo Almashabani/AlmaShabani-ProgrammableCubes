@@ -1,0 +1,13 @@
+{
+  "case": "JWST",
+  "correct": 608,
+  "total": 643,
+  "accuracy": 94.55676516329704,
+  "starting_moves": 4551,
+  "moves": 4551,
+  "moves_saved": 0,
+  "loops_removed": 0,
+  "starting_fitness": -0.9083237555555557,
+  "fitness": -0.9083237555555557,
+  "esa": "PASSED"
+}

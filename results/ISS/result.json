@@ -1,0 +1,13 @@
+{
+  "case": "ISS",
+  "correct": 148,
+  "total": 148,
+  "accuracy": 100.0,
+  "starting_moves": 485,
+  "moves": 485,
+  "moves_saved": 0,
+  "loops_removed": 0,
+  "starting_fitness": -0.9894503233392123,
+  "fitness": -0.9894503233392122,
+  "esa": "PASSED"
+}

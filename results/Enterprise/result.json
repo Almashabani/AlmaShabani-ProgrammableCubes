@@ -1,0 +1,13 @@
+{
+  "case": "Enterprise",
+  "correct": 1446,
+  "total": 1472,
+  "accuracy": 98.2336956521739,
+  "starting_moves": 9938,
+  "moves": 9938,
+  "moves_saved": 0,
+  "loops_removed": 0,
+  "starting_fitness": -0.9628044444444445,
+  "fitness": -0.9628044444444445,
+  "esa": "PASSED"
+}
