@@ -11,9 +11,8 @@ from time import perf_counter
 import sys, os, json, zipfile
 import numpy as np
 
-ROOT = Path("/kaggle/working/twocube_official_test")
-sys.path.insert(0, str(ROOT))
-os.chdir(ROOT)
+ROOT = Path(__file__).resolve().parents[1]
+
 
 from cube_core import Problem, replay
 from route_planner import route_to_targets, static_moves
@@ -21,7 +20,6 @@ from RUN_OFFICIAL_TRO import official_verify
 
 CASES = ["ISS", "JWST", "Enterprise"]
 OUT = ROOT / "universal_solver_v510"
-OUT.mkdir(parents=True, exist_ok=True)
 
 # Common parameters for every dataset
 SEED_START = 5100
@@ -116,7 +114,7 @@ def save_best(folder, case, p, moves, state, fitness):
     })
 
     backup = Path(
-        f"/kaggle/working/V510_{case}_LATEST_BACKUP.zip"
+        f"{ROOT}/runs/V510_{case}_LATEST_BACKUP.zip"
     )
 
     temp = backup.with_name(backup.name + ".tmp")
@@ -342,10 +340,17 @@ def placement_round(
     baseline = state
     baseline_correct = p.overlap(state)
 
+    overall_deadline = deadline
+
     for target in select_targets(p, baseline, rng):
 
-        if perf_counter() >= deadline:
+        if perf_counter() >= overall_deadline:
             break
+
+        deadline = min(
+            overall_deadline,
+            perf_counter() + TARGET_SECONDS
+        )
 
         stats["targets"] += 1
 
@@ -686,9 +691,8 @@ import os
 import zipfile
 import numpy as np
 
-ROOT = Path("/kaggle/working/twocube_official_test")
+ROOT = Path(__file__).resolve().parents[1]
 OUT511 = ROOT / "universal_solver_v511"
-OUT511.mkdir(parents=True, exist_ok=True)
 
 CASES511 = ["ISS", "JWST", "Enterprise"]
 SEED_START511 = 5110
@@ -843,7 +847,7 @@ def save511(folder, case, p, moves, state, fitness):
     })
 
     backup = Path(
-        f"/kaggle/working/V511_{case}_LATEST_BACKUP.zip"
+        f"{ROOT}/runs/V511_{case}_LATEST_BACKUP.zip"
     )
     tmp_backup = backup.with_name(
         backup.name + ".tmp"
@@ -954,3 +958,230 @@ def apply_profile(profile):
 # ------------------------------------------------------------
 # 5. Universal optimization execution
 # ------------------------------------------------------------
+
+
+
+
+
+TARGET_SECONDS = 8
+SEARCH_MODE = "mobility"
+
+
+def mobility(state, i, occupied=None):
+
+    if occupied is None:
+        occupied = set(state)
+
+    return len(list(
+        static_moves(
+            state[i],
+            occupied - {state[i]}
+        )
+    ))
+
+
+def select_targets(p, state, rng):
+
+    occupied = set(state)
+
+    free_by_type = {
+        t: {
+            tuple(q) for q in goals
+            if tuple(q) not in occupied
+        }
+        for t, goals in p.target_by_type.items()
+    }
+
+    candidates = []
+
+    for i in range(p.n):
+
+        if correct_cube(p, state, i):
+            continue
+
+        goals = free_by_type.get(p.types[i], set())
+
+        if not goals:
+            continue
+
+        d = min(
+            distance(state[i], q)
+            for q in goals
+        )
+
+        m = mobility(state, i, occupied)
+
+        if SEARCH_MODE == "mobility":
+
+            rank = (
+                1.0 * d
+                + (8 if m == 0 else 0)
+                - 0.20 * min(m, 10)
+                + rng.random() * 3
+            )
+
+        elif SEARCH_MODE == "blocked":
+
+            rank = (
+                0.7 * d
+                + (0 if m == 0 else 8)
+                + rng.random() * 4
+            )
+
+        else:
+
+            rank = (
+                0.5 * d
+                + rng.random() * 12
+            )
+
+        candidates.append((rank, i))
+
+    candidates.sort()
+
+    near_count = min(
+        TARGET_LIMIT * 2 // 3,
+        len(candidates)
+    )
+
+    selected = [
+        i for _, i in candidates[:near_count]
+    ]
+
+    others = [
+        i for _, i in candidates[near_count:]
+    ]
+
+    rng.shuffle(others)
+
+    return selected + others[
+        :max(0, TARGET_LIMIT - len(selected))
+    ]
+
+
+def helpers_for(p, state, target, used, rng):
+
+    goals = goals_for(p, state, target)
+
+    if not goals:
+        return []
+
+    occupied = set(state)
+
+    nearest = sorted(
+        goals,
+        key=lambda q: distance(state[target], q)
+    )[:4]
+
+    ranked = []
+
+    for j, pos in enumerate(state):
+
+        if j == target:
+            continue
+
+        corridor = min(
+            corridor_distance(
+                pos, state[target], q
+            )
+            for q in nearest
+        )
+
+        nearby = distance(
+            pos, state[target]
+        )
+
+        correct_penalty = (
+            2.0 if correct_cube(p, state, j)
+            else 0.0
+        )
+
+        repeat_penalty = (
+            1.5 if j in used else 0.0
+        )
+
+        rank = (
+            1.5 * corridor
+            + 0.25 * nearby
+            + correct_penalty
+            + repeat_penalty
+            + rng.random() * 2
+        )
+
+        ranked.append((rank, j))
+
+    ranked.sort()
+
+    # Test mobility only for promising helpers.
+    selected = []
+
+    for rank, j in ranked[:HELPER_LIMIT * 3]:
+
+        m = mobility(state, j, occupied)
+
+        if m == 0:
+            continue
+
+        selected.append((
+            rank - 0.15 * min(m, 10),
+            j
+        ))
+
+    selected.sort()
+
+    return [
+        j for _, j in selected[:HELPER_LIMIT]
+    ]
+
+
+PROFILES515 = [
+    {
+        "name": "mobility-first",
+        "mode": "mobility",
+        "seconds": 120,
+        "target_seconds": 8,
+        "beam": 16,
+        "helpers": 16,
+        "detours": 3,
+        "depth": 90,
+        "nodes": 3200,
+        "targets": 30,
+        "moves_per_helper": 4
+    },
+    {
+        "name": "blocked-repair",
+        "mode": "blocked",
+        "seconds": 120,
+        "target_seconds": 12,
+        "beam": 20,
+        "helpers": 18,
+        "detours": 5,
+        "depth": 100,
+        "nodes": 4000,
+        "targets": 25,
+        "moves_per_helper": 4
+    },
+    {
+        "name": "topology-diversified",
+        "mode": "diversified",
+        "seconds": 120,
+        "target_seconds": 8,
+        "beam": 24,
+        "helpers": 20,
+        "detours": 4,
+        "depth": 90,
+        "nodes": 3500,
+        "targets": 35,
+        "moves_per_helper": 5
+    }
+]
+
+
+def apply_profile515(profile):
+
+    global TARGET_SECONDS, SEARCH_MODE
+
+    apply_profile(profile)
+
+    TARGET_SECONDS = profile["target_seconds"]
+    SEARCH_MODE = profile["mode"]

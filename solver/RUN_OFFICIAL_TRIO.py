@@ -48,13 +48,13 @@ def official_verify(root,case,p,commands):
 
 
 # ============================= USER SETTINGS ============================
-ESA_ROOT=Path.home()/'Desktop'/'SpOC3'/'Challenge 3 Programmable Cubes'
+ESA_ROOT=Path(__file__).resolve().parents[1]
 CASES=('ISS',)                         # then add 'JWST' / 'Enterprise'
 SEEDS=tuple(range(20))
 SECONDS_PER_SEED=25.0
 TARGET_FITNESS=-0.98
 INITIAL_BEST_CHROMOSOME=None           # optional full validated ESA chromosome .npy
-RESULTS=Path(__file__).resolve().parent/'official_results'
+RESULTS=Path(__file__).resolve().parents[1]/'runs'/'official_results'
 # =======================================================================
 
 

@@ -22,7 +22,7 @@ import placement_v515 as topology
 import universal_solver_v5121 as optimizer
 
 
-DEFAULT_ROOT = Path(__file__).resolve().parent
+DEFAULT_ROOT = Path(__file__).resolve().parents[1]
 
 
 # ============================================================

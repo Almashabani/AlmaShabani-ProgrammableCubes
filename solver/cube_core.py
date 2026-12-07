@@ -282,6 +282,11 @@ class Problem:
     def official(cls, root: str | Path, name: str) -> 'Problem':
         base = Path(root).expanduser().resolve()
         problem_json = base/'problems'/f'{name.upper()}.json'
+        if not problem_json.exists():
+            matches = [f for f in (base/'problems').glob('*.json') if f.stem.casefold() == name.casefold()]
+            if len(matches) != 1:
+                raise FileNotFoundError(f'Unknown or ambiguous problem: {name}')
+            problem_json = matches[0]
         spec = json.loads(problem_json.read_text())
         # Honor the configured ESA path, including user-customized absolute paths.
         folder = Path(spec['path']).expanduser()

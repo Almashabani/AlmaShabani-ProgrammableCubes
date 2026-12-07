@@ -11,9 +11,8 @@ from time import perf_counter
 import sys, os, json, zipfile, heapq
 import numpy as np
 
-ROOT = Path("/kaggle/working/twocube_official_test")
-sys.path.insert(0, str(ROOT))
-os.chdir(ROOT)
+ROOT = Path(__file__).resolve().parents[1]
+
 
 from cube_core import Problem, replay
 from route_planner import static_moves
@@ -21,7 +20,6 @@ from RUN_OFFICIAL_TRO import official_verify
 
 CASES = ["Enterprise"]
 OUT = ROOT / "universal_solver_v5121"
-OUT.mkdir(parents=True, exist_ok=True)
 
 SEED_START = 5121
 
@@ -148,7 +146,7 @@ def save_best(p, case, moves, state, score):
     )
 
     backup = Path(
-        f"/kaggle/working/V5121_{case}_LATEST_BACKUP.zip"
+        f"{ROOT}/runs/V5121_{case}_LATEST_BACKUP.zip"
     )
     temp_zip = Path(str(backup) + ".tmp")
 
@@ -481,4 +479,3 @@ def optimize(p, case, moves, state, score, seed):
 # ------------------------------------------------------------
 # RUN UNIVERSAL OPTIMIZER
 # ------------------------------------------------------------
-
