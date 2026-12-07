@@ -1,0 +1,196 @@
+[
+  {
+    "case": "Enterprise",
+    "seed": 5141,
+    "initial_correct": 1367,
+    "final_correct": 1367,
+    "total": 1472,
+    "cubes_gained": 0,
+    "initial_moves": 7476,
+    "final_moves": 7476,
+    "initial_fitness": -0.896806854460094,
+    "final_fitness": -0.896806854460094,
+    "accuracy": 92.86684782608695,
+    "elapsed_seconds": 402.18789985800004,
+    "direct_placement": {
+      "attempts": 25,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "wide-beam",
+        "pass": 1,
+        "targets": 5,
+        "expansions": 3538,
+        "routes": 12,
+        "improvements": 0
+      },
+      {
+        "profile": "deep-repair",
+        "pass": 1,
+        "targets": 6,
+        "expansions": 3290,
+        "routes": 21,
+        "improvements": 0
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 1,
+        "targets": 5,
+        "expansions": 4357,
+        "routes": 3,
+        "improvements": 0
+      }
+    ],
+    "command_optimization": {
+      "windows_tested": 5,
+      "local_searches": 5,
+      "replacements": 0,
+      "cycles_removed": 0,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  },
+  {
+    "case": "Enterprise",
+    "seed": 5142,
+    "initial_correct": 1367,
+    "final_correct": 1370,
+    "total": 1472,
+    "cubes_gained": 3,
+    "initial_moves": 7476,
+    "final_moves": 7499,
+    "initial_fitness": -0.896806854460094,
+    "final_fitness": -0.899414585289515,
+    "accuracy": 93.07065217391305,
+    "elapsed_seconds": 969.6915689589996,
+    "direct_placement": {
+      "attempts": 22,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "wide-beam",
+        "pass": 1,
+        "targets": 7,
+        "expansions": 4742,
+        "routes": 59,
+        "improvements": 1
+      },
+      {
+        "profile": "deep-repair",
+        "pass": 1,
+        "targets": 3,
+        "expansions": 1202,
+        "routes": 1,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 1,
+        "targets": 6,
+        "expansions": 5718,
+        "routes": 63,
+        "improvements": 1
+      }
+    ],
+    "command_optimization": {
+      "windows_tested": 0,
+      "local_searches": 0,
+      "replacements": 0,
+      "cycles_removed": 0,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  },
+  {
+    "case": "Enterprise",
+    "seed": 5143,
+    "initial_correct": 1370,
+    "final_correct": 1371,
+    "total": 1472,
+    "cubes_gained": 1,
+    "initial_moves": 7499,
+    "final_moves": 7516,
+    "initial_fitness": -0.899414585289515,
+    "final_fitness": -0.9002703912363067,
+    "accuracy": 93.13858695652173,
+    "elapsed_seconds": 663.4272815229997,
+    "direct_placement": {
+      "attempts": 18,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "deep-repair",
+        "pass": 1,
+        "targets": 6,
+        "expansions": 3525,
+        "routes": 41,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 1,
+        "targets": 6,
+        "expansions": 6398,
+        "routes": 61,
+        "improvements": 0
+      },
+      {
+        "profile": "wide-beam",
+        "pass": 1,
+        "targets": 6,
+        "expansions": 4389,
+        "routes": 263,
+        "improvements": 0
+      }
+    ],
+    "command_optimization": {
+      "skipped": true,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  },
+  {
+    "case": "Enterprise",
+    "seed": 5144,
+    "initial_correct": 1371,
+    "final_correct": 1371,
+    "total": 1472,
+    "cubes_gained": 0,
+    "initial_moves": 7516,
+    "final_moves": 7516,
+    "initial_fitness": -0.9002703912363067,
+    "final_fitness": -0.9002703912363067,
+    "accuracy": 93.13858695652173,
+    "elapsed_seconds": 474.4225564360004,
+    "direct_placement": {
+      "attempts": 0,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "deep-repair-enhanced",
+        "pass": 1,
+        "targets": 5,
+        "expansions": 7846,
+        "routes": 54,
+        "improvements": 0
+      },
+      {
+        "profile": "diversified-enhanced",
+        "pass": 1,
+        "targets": 3,
+        "expansions": 6903,
+        "routes": 76,
+        "improvements": 0
+      }
+    ],
+    "command_optimization": {
+      "skipped": true,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  }
+]

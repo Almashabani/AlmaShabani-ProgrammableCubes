@@ -1,0 +1,20 @@
+{
+  "version": "V5.16",
+  "phase": "adaptive_repair_continuation",
+  "case": "Enterprise",
+  "seed": 5164,
+  "historical_checkpoint_used": false,
+  "initial_correct": 336,
+  "starting_correct": 1224,
+  "correct": 1238,
+  "total": 1472,
+  "cubes_gained": 14,
+  "remaining": 234,
+  "accuracy": 84.10326086956522,
+  "starting_moves": 4007,
+  "moves": 4158,
+  "starting_fitness": -0.7759210641627544,
+  "fitness": -0.7880276056338029,
+  "elapsed_seconds": 1819.1778637379994,
+  "esa_verified": true
+}

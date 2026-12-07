@@ -1,0 +1,23 @@
+{
+  "version": "V4 Gamma.2",
+  "algorithm": "Local Path Replacement",
+  "case": "Enterprise",
+  "total": 1472,
+  "correct": 1445,
+  "starting_moves": 9913,
+  "moves": 9884,
+  "moves_saved": 29,
+  "starting_fitness": -0.9619601564945227,
+  "fitness": -0.9620019092331769,
+  "fitness_improvement": 4.175273865414386e-05,
+  "statistics": {
+    "candidate_segments": 1097,
+    "bfs_attempts": 1097,
+    "bfs_expanded": 63243,
+    "successful_replacements": 22,
+    "commands_saved": 29
+  },
+  "final_state_identical": true,
+  "elapsed": 170.77061141599916,
+  "esa": "PASSED"
+}

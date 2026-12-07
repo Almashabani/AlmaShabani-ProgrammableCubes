@@ -1,0 +1,10 @@
+{
+  "version": "V516",
+  "phase": "command_optimization",
+  "case": "Enterprise",
+  "correct": 1250,
+  "total": 1472,
+  "moves": 4235,
+  "fitness": -0.7984801251956183,
+  "esa_verified": true
+}

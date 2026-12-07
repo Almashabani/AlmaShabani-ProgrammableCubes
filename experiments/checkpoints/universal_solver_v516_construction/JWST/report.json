@@ -1,0 +1,19 @@
+{
+  "version": "V5.16",
+  "phase": "construction",
+  "case": "JWST",
+  "seed": 5161,
+  "checkpoint_used": false,
+  "initial_correct": 143,
+  "correct": 478,
+  "total": 643,
+  "cubes_gained": 335,
+  "remaining": 165,
+  "accuracy": 74.33903576982893,
+  "moves": 1542,
+  "max_commands": 30000,
+  "fitness": -0.6626555111111111,
+  "construction_seconds": 108.3512521990001,
+  "elapsed_seconds": 118.8061797610003,
+  "esa_verified": true
+}

@@ -1,0 +1,228 @@
+[
+  {
+    "case": "JWST",
+    "seed": 5141,
+    "initial_correct": 570,
+    "final_correct": 572,
+    "total": 643,
+    "cubes_gained": 2,
+    "initial_moves": 3411,
+    "final_moves": 3443,
+    "initial_fitness": -0.8377535333333332,
+    "final_fitness": -0.8416011185185186,
+    "accuracy": 88.95800933125972,
+    "elapsed_seconds": 282.88377225599993,
+    "direct_placement": {
+      "attempts": 20,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "wide-beam",
+        "pass": 1,
+        "targets": 12,
+        "expansions": 2416,
+        "routes": 473,
+        "improvements": 0
+      },
+      {
+        "profile": "deep-repair",
+        "pass": 1,
+        "targets": 7,
+        "expansions": 1607,
+        "routes": 219,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 1,
+        "targets": 9,
+        "expansions": 2569,
+        "routes": 294,
+        "improvements": 1
+      }
+    ],
+    "command_optimization": {
+      "windows_tested": 259,
+      "local_searches": 259,
+      "replacements": 0,
+      "cycles_removed": 0,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  },
+  {
+    "case": "JWST",
+    "seed": 5142,
+    "initial_correct": 572,
+    "final_correct": 573,
+    "total": 643,
+    "cubes_gained": 1,
+    "initial_moves": 3443,
+    "final_moves": 3452,
+    "initial_fitness": -0.8416011185185186,
+    "final_fitness": -0.8435582518518518,
+    "accuracy": 89.11353032659409,
+    "elapsed_seconds": 424.39204800200014,
+    "direct_placement": {
+      "attempts": 22,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "wide-beam",
+        "pass": 1,
+        "targets": 18,
+        "expansions": 4895,
+        "routes": 849,
+        "improvements": 0
+      },
+      {
+        "profile": "deep-repair",
+        "pass": 1,
+        "targets": 13,
+        "expansions": 3210,
+        "routes": 579,
+        "improvements": 1
+      },
+      {
+        "profile": "deep-repair",
+        "pass": 2,
+        "targets": 4,
+        "expansions": 615,
+        "routes": 86,
+        "improvements": 0
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 1,
+        "targets": 17,
+        "expansions": 6764,
+        "routes": 637,
+        "improvements": 0
+      }
+    ],
+    "command_optimization": {
+      "windows_tested": 153,
+      "local_searches": 153,
+      "replacements": 0,
+      "cycles_removed": 0,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  },
+  {
+    "case": "JWST",
+    "seed": 5143,
+    "initial_correct": 573,
+    "final_correct": 575,
+    "total": 643,
+    "cubes_gained": 2,
+    "initial_moves": 3452,
+    "final_moves": 3474,
+    "initial_fitness": -0.8435582518518518,
+    "final_fitness": -0.8474534666666667,
+    "accuracy": 89.42457231726283,
+    "elapsed_seconds": 381.15672793999966,
+    "direct_placement": {
+      "attempts": 18,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "deep-repair",
+        "pass": 1,
+        "targets": 18,
+        "expansions": 3749,
+        "routes": 918,
+        "improvements": 0
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 1,
+        "targets": 3,
+        "expansions": 544,
+        "routes": 52,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 2,
+        "targets": 4,
+        "expansions": 1152,
+        "routes": 329,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-search",
+        "pass": 3,
+        "targets": 3,
+        "expansions": 994,
+        "routes": 271,
+        "improvements": 0
+      },
+      {
+        "profile": "wide-beam",
+        "pass": 1,
+        "targets": 20,
+        "expansions": 5395,
+        "routes": 942,
+        "improvements": 0
+      }
+    ],
+    "command_optimization": {
+      "skipped": true,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  },
+  {
+    "case": "JWST",
+    "seed": 5144,
+    "initial_correct": 575,
+    "final_correct": 576,
+    "total": 643,
+    "cubes_gained": 1,
+    "initial_moves": 3474,
+    "final_moves": 3481,
+    "initial_fitness": -0.8474534666666667,
+    "final_fitness": -0.8494201259259259,
+    "accuracy": 89.5800933125972,
+    "elapsed_seconds": 333.9787794639997,
+    "direct_placement": {
+      "attempts": 0,
+      "improvements": 0
+    },
+    "placement_history": [
+      {
+        "profile": "deep-repair-enhanced",
+        "pass": 1,
+        "targets": 11,
+        "expansions": 7260,
+        "routes": 1371,
+        "improvements": 0
+      },
+      {
+        "profile": "diversified-enhanced",
+        "pass": 1,
+        "targets": 5,
+        "expansions": 3138,
+        "routes": 458,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-enhanced",
+        "pass": 2,
+        "targets": 8,
+        "expansions": 4054,
+        "routes": 218,
+        "improvements": 0
+      }
+    ],
+    "command_optimization": {
+      "skipped": true,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  }
+]

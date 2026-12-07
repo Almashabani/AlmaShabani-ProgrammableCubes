@@ -1,0 +1,19 @@
+{
+  "version": "V5.16",
+  "phase": "construction",
+  "case": "Enterprise",
+  "seed": 5161,
+  "checkpoint_used": false,
+  "initial_correct": 336,
+  "correct": 755,
+  "total": 1472,
+  "cubes_gained": 419,
+  "remaining": 717,
+  "accuracy": 51.29076086956522,
+  "moves": 818,
+  "max_commands": 100000,
+  "fitness": -0.3676603129890455,
+  "construction_seconds": 265.2111277609997,
+  "elapsed_seconds": 278.32286480599987,
+  "esa_verified": true
+}

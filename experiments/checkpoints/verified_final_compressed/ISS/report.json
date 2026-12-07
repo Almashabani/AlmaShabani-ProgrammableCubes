@@ -1,0 +1,21 @@
+{
+  "version": "Final Path Compression",
+  "algorithm": "Local Path Replacement",
+  "case": "ISS",
+  "total": 148,
+  "correct": 148,
+  "starting_moves": 485,
+  "moves": 485,
+  "moves_saved": 0,
+  "starting_fitness": -0.9894503233392123,
+  "fitness": -0.9894503233392122,
+  "fitness_improvement": 0.0,
+  "statistics": {
+    "candidate_segments": 96,
+    "bfs_attempts": 96,
+    "bfs_expanded": 515
+  },
+  "final_state_identical": true,
+  "elapsed": 0.6981040360005863,
+  "esa": "PASSED"
+}

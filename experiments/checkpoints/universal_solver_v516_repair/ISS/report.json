@@ -1,0 +1,10 @@
+{
+  "version": "V5.15",
+  "seed": 5164,
+  "case": "ISS",
+  "correct": 146,
+  "total": 148,
+  "moves": 518,
+  "fitness": -0.97285949441505,
+  "esa_verified": true
+}

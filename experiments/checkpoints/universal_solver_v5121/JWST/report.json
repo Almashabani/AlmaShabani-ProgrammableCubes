@@ -1,0 +1,8 @@
+{
+  "case": "JWST",
+  "correct": 570,
+  "total": 643,
+  "moves": 3411,
+  "fitness": -0.8377535333333332,
+  "esa_verified": true
+}

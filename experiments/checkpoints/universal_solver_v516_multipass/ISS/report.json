@@ -1,0 +1,37 @@
+{
+  "version": "V5.16",
+  "phase": "adaptive_multipass",
+  "case": "ISS",
+  "seed": 5162,
+  "historical_checkpoint_used": false,
+  "initial_correct": 22,
+  "starting_correct": 132,
+  "correct": 132,
+  "total": 148,
+  "cubes_gained_phase2": 0,
+  "cubes_gained_from_scratch": 110,
+  "remaining": 16,
+  "accuracy": 89.1891891891892,
+  "starting_moves": 383,
+  "moves": 383,
+  "starting_fitness": -0.8646848912404468,
+  "fitness": -0.8646848912404468,
+  "elapsed_seconds": 1.1288002410001354,
+  "esa_verified": true,
+  "history": [
+    {
+      "profile": "support-construction",
+      "before": 132,
+      "accepted": false,
+      "after": 132,
+      "elapsed_seconds": 0.0013649170005010092
+    },
+    {
+      "profile": "balanced-continuation",
+      "before": 132,
+      "accepted": false,
+      "after": 132,
+      "elapsed_seconds": 0.0013023740002608974
+    }
+  ]
+}

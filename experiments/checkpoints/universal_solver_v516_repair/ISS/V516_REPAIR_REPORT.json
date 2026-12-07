@@ -1,0 +1,18 @@
+{
+  "version": "V5.16",
+  "phase": "topology_repair",
+  "case": "ISS",
+  "seed": 5163,
+  "historical_checkpoint_used": false,
+  "initial_correct": 22,
+  "starting_correct": 132,
+  "correct": 142,
+  "total": 148,
+  "cubes_gained_phase3": 10,
+  "remaining": 6,
+  "accuracy": 95.94594594594595,
+  "moves": 477,
+  "fitness": -0.9420052910052908,
+  "elapsed_seconds": 137.1893441510001,
+  "esa_verified": true
+}

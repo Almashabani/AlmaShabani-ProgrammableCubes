@@ -1,0 +1,20 @@
+{
+  "version": "Final Loop Erasure",
+  "algorithm": "Exact Loop Erasure",
+  "case": "ISS",
+  "source": "verified_shorter/ISS/best_moves.npy",
+  "total": 148,
+  "starting_correct": 148,
+  "correct": 148,
+  "starting_moves": 485,
+  "moves": 485,
+  "moves_saved": 0,
+  "loops_removed": 0,
+  "compression_percent": 0.0,
+  "starting_fitness": -0.9894503233392123,
+  "fitness": -0.9894503233392122,
+  "fitness_improvement": -1.1102230246251565e-16,
+  "final_state_identical": true,
+  "elapsed": 1.059531828002946,
+  "esa": "PASSED"
+}

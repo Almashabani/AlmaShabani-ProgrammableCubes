@@ -1,0 +1,25 @@
+{
+  "version": "V516",
+  "phase": "command_optimization",
+  "case": "Enterprise",
+  "seed": 5166,
+  "correct": 1250,
+  "total": 1472,
+  "starting_moves": 4235,
+  "moves": 4235,
+  "commands_saved": 0,
+  "reduction_percent": 0.0,
+  "starting_fitness": -0.7984801251956183,
+  "fitness": -0.7984801251956183,
+  "fitness_improvement": 0.0,
+  "same_final_configuration": true,
+  "elapsed_seconds": 330.92170998099937,
+  "stats": {
+    "windows_tested": 283,
+    "local_searches": 283,
+    "replacements": 0,
+    "cycles_removed": 0,
+    "commands_saved": 0
+  },
+  "esa_verified": true
+}

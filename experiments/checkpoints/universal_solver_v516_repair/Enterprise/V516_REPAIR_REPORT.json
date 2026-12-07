@@ -1,0 +1,18 @@
+{
+  "version": "V5.16",
+  "phase": "topology_repair",
+  "case": "Enterprise",
+  "seed": 5163,
+  "historical_checkpoint_used": false,
+  "initial_correct": 336,
+  "starting_correct": 1218,
+  "correct": 1224,
+  "total": 1472,
+  "cubes_gained_phase3": 6,
+  "remaining": 248,
+  "accuracy": 83.15217391304348,
+  "moves": 4007,
+  "fitness": -0.7759210641627544,
+  "elapsed_seconds": 841.2728325879998,
+  "esa_verified": true
+}

@@ -1,0 +1,470 @@
+{
+  "version": "V5.17",
+  "algorithm": "Adaptive Hybrid Solver",
+  "case": "Enterprise",
+  "seed": 5171,
+  "time_scale": 1.0,
+  "max_rounds": 3,
+  "historical_checkpoint_used": false,
+  "initial_correct": 336,
+  "correct": 1256,
+  "total": 1472,
+  "remaining": 216,
+  "accuracy": 85.32608695652173,
+  "cubes_gained": 920,
+  "moves": 4333,
+  "max_commands": 100000,
+  "fitness": -0.8036207198748044,
+  "stats": {
+    "construction_gain": 872,
+    "topology_gain": 35,
+    "pair_gain": 7,
+    "macro_gain": 6,
+    "commands_saved": 0,
+    "pair_states_expanded": 2611544,
+    "pairs_tested": 960,
+    "topology_expansions": 64007
+  },
+  "history": [
+    {
+      "method": "construction",
+      "before": 336,
+      "after": 888,
+      "gain": 552,
+      "moves": 1268,
+      "fitness": -0.4840898904538342
+    },
+    {
+      "method": "construction",
+      "before": 888,
+      "after": 1208,
+      "gain": 320,
+      "moves": 3845,
+      "fitness": -0.7620697965571205
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 1208,
+      "after": 1209,
+      "gain": 1,
+      "moves": 3851,
+      "fitness": -0.7629414397496089
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 1209,
+      "after": 1210,
+      "gain": 1,
+      "moves": 3853,
+      "fitness": -0.7638188419405321
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 1210,
+      "after": 1211,
+      "gain": 1,
+      "moves": 3858,
+      "fitness": -0.7646919248826292
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 1211,
+      "after": 1212,
+      "gain": 1,
+      "moves": 3861,
+      "fitness": -0.7655678873239438
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 1212,
+      "after": 1213,
+      "gain": 1,
+      "moves": 3873,
+      "fitness": -0.7664308920187793
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 1213,
+      "after": 1214,
+      "gain": 1,
+      "moves": 3875,
+      "fitness": -0.7673082942097027
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 1214,
+      "after": 1215,
+      "gain": 1,
+      "moves": 3897,
+      "fitness": -0.7681569014084509
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 1215,
+      "after": 1216,
+      "gain": 1,
+      "moves": 3903,
+      "fitness": -0.7690285446009391
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 1216,
+      "after": 1217,
+      "gain": 1,
+      "moves": 3916,
+      "fitness": -0.7698901095461659
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 1,
+      "before": 1217,
+      "after": 1218,
+      "gain": 1,
+      "moves": 3919,
+      "fitness": -0.7707660719874805
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 1,
+      "before": 1218,
+      "after": 1219,
+      "gain": 1,
+      "moves": 3938,
+      "fitness": -0.7716189984350548
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 1,
+      "before": 1219,
+      "after": 1220,
+      "gain": 1,
+      "moves": 3942,
+      "fitness": -0.7724935211267605
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 1,
+      "before": 1220,
+      "after": 1221,
+      "gain": 1,
+      "moves": 3947,
+      "fitness": -0.7733666040688578
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 1,
+      "before": 1221,
+      "after": 1222,
+      "gain": 1,
+      "moves": 3958,
+      "fitness": -0.7742310485133023
+    },
+    {
+      "method": "pair",
+      "before": 1222,
+      "after": 1223,
+      "gain": 1,
+      "moves": 3962,
+      "fitness": -0.7751055712050078
+    },
+    {
+      "method": "macro",
+      "before": 1223,
+      "after": 1224,
+      "gain": 1,
+      "moves": 3969,
+      "fitness": -0.7759757746478875
+    },
+    {
+      "method": "pair",
+      "before": 1224,
+      "after": 1225,
+      "gain": 1,
+      "moves": 3976,
+      "fitness": -0.7768459780907669
+    },
+    {
+      "method": "pair",
+      "before": 1225,
+      "after": 1226,
+      "gain": 1,
+      "moves": 3981,
+      "fitness": -0.7777190610328638
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 1226,
+      "after": 1227,
+      "gain": 1,
+      "moves": 3987,
+      "fitness": -0.7785907042253521
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 1227,
+      "after": 1228,
+      "gain": 1,
+      "moves": 4031,
+      "fitness": -0.7794076369327073
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 1228,
+      "after": 1229,
+      "gain": 1,
+      "moves": 4040,
+      "fitness": -0.7802749608763693
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 1229,
+      "after": 1230,
+      "gain": 1,
+      "moves": 4051,
+      "fitness": -0.7811394053208137
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 2,
+      "before": 1230,
+      "after": 1231,
+      "gain": 1,
+      "moves": 4060,
+      "fitness": -0.7820067292644758
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 2,
+      "before": 1231,
+      "after": 1232,
+      "gain": 1,
+      "moves": 4064,
+      "fitness": -0.7828812519561816
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 2,
+      "before": 1232,
+      "after": 1233,
+      "gain": 1,
+      "moves": 4092,
+      "fitness": -0.783721220657277
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 2,
+      "before": 1233,
+      "after": 1234,
+      "gain": 1,
+      "moves": 4097,
+      "fitness": -0.7845943035993741
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 2,
+      "before": 1234,
+      "after": 1235,
+      "gain": 1,
+      "moves": 4103,
+      "fitness": -0.7854659467918623
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 2,
+      "before": 1235,
+      "after": 1236,
+      "gain": 1,
+      "moves": 4106,
+      "fitness": -0.7863419092331769
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 2,
+      "before": 1236,
+      "after": 1237,
+      "gain": 1,
+      "moves": 4115,
+      "fitness": -0.7872092331768388
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 2,
+      "before": 1237,
+      "after": 1238,
+      "gain": 1,
+      "moves": 4120,
+      "fitness": -0.7880823161189359
+    },
+    {
+      "method": "pair",
+      "before": 1238,
+      "after": 1239,
+      "gain": 1,
+      "moves": 4124,
+      "fitness": -0.7889568388106417
+    },
+    {
+      "method": "macro",
+      "before": 1239,
+      "after": 1244,
+      "gain": 5,
+      "moves": 4169,
+      "fitness": -0.7932934585289516
+    },
+    {
+      "method": "pair",
+      "before": 1244,
+      "after": 1245,
+      "gain": 1,
+      "moves": 4174,
+      "fitness": -0.7941665414710485
+    },
+    {
+      "method": "pair",
+      "before": 1245,
+      "after": 1246,
+      "gain": 1,
+      "moves": 4188,
+      "fitness": -0.7950266666666667
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 3,
+      "before": 1246,
+      "after": 1247,
+      "gain": 1,
+      "moves": 4196,
+      "fitness": -0.7958954303599375
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 3,
+      "before": 1247,
+      "after": 1248,
+      "gain": 1,
+      "moves": 4214,
+      "fitness": -0.7967497965571206
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 3,
+      "before": 1248,
+      "after": 1249,
+      "gain": 1,
+      "moves": 4221,
+      "fitness": -0.7976199999999999
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 3,
+      "before": 1249,
+      "after": 1250,
+      "gain": 1,
+      "moves": 4241,
+      "fitness": -0.7984714866979657
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 3,
+      "before": 1250,
+      "after": 1251,
+      "gain": 1,
+      "moves": 4269,
+      "fitness": -0.7993114553990611
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 3,
+      "before": 1251,
+      "after": 1252,
+      "gain": 1,
+      "moves": 4291,
+      "fitness": -0.8001600625978091
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 3,
+      "before": 1252,
+      "after": 1253,
+      "gain": 1,
+      "moves": 4303,
+      "fitness": -0.8010230672926449
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 3,
+      "before": 1253,
+      "after": 1254,
+      "gain": 1,
+      "moves": 4313,
+      "fitness": -0.801888951486698
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 3,
+      "before": 1254,
+      "after": 1255,
+      "gain": 1,
+      "moves": 4322,
+      "fitness": -0.80275627543036
+    },
+    {
+      "method": "pair",
+      "before": 1255,
+      "after": 1256,
+      "gain": 1,
+      "moves": 4333,
+      "fitness": -0.8036207198748044
+    }
+  ],
+  "elapsed_seconds": 5232.385423158001,
+  "esa_verified": true
+}

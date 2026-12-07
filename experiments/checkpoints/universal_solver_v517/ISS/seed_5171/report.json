@@ -1,0 +1,190 @@
+{
+  "version": "V5.17",
+  "algorithm": "Adaptive Hybrid Solver",
+  "case": "ISS",
+  "seed": 5171,
+  "time_scale": 1.0,
+  "max_rounds": 3,
+  "historical_checkpoint_used": false,
+  "initial_correct": 22,
+  "correct": 148,
+  "total": 148,
+  "remaining": 0,
+  "accuracy": 100.0,
+  "cubes_gained": 126,
+  "moves": 547,
+  "max_commands": 6000,
+  "fitness": -0.9881017048794827,
+  "stats": {
+    "construction_gain": 111,
+    "topology_gain": 15,
+    "pair_gain": 0,
+    "macro_gain": 0,
+    "commands_saved": 1,
+    "pair_states_expanded": 1023500,
+    "pairs_tested": 293,
+    "topology_expansions": 62517
+  },
+  "history": [
+    {
+      "method": "construction",
+      "before": 22,
+      "after": 133,
+      "gain": 111,
+      "moves": 395,
+      "fitness": -0.8723603762492652
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 133,
+      "after": 134,
+      "gain": 1,
+      "moves": 402,
+      "fitness": -0.8801446208112875
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 134,
+      "after": 135,
+      "gain": 1,
+      "moves": 409,
+      "fitness": -0.8879288653733097
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 135,
+      "after": 136,
+      "gain": 1,
+      "moves": 414,
+      "fitness": -0.895756613756614
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 136,
+      "after": 137,
+      "gain": 1,
+      "moves": 425,
+      "fitness": -0.9034538506760729
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 137,
+      "after": 138,
+      "gain": 1,
+      "moves": 438,
+      "fitness": -0.9111075837742506
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 138,
+      "after": 139,
+      "gain": 1,
+      "moves": 452,
+      "fitness": -0.9187395649617872
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 139,
+      "after": 140,
+      "gain": 1,
+      "moves": 464,
+      "fitness": -0.9264150499706055
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 140,
+      "after": 141,
+      "gain": 1,
+      "moves": 473,
+      "fitness": -0.9341557907113462
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 141,
+      "after": 142,
+      "gain": 1,
+      "moves": 487,
+      "fitness": -0.941787771898883
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 142,
+      "after": 143,
+      "gain": 1,
+      "moves": 499,
+      "fitness": -0.9494632569077014
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 143,
+      "after": 144,
+      "gain": 1,
+      "moves": 509,
+      "fitness": -0.9571822457378014
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 144,
+      "after": 145,
+      "gain": 1,
+      "moves": 524,
+      "fitness": -0.9647924750146972
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 145,
+      "after": 146,
+      "gain": 1,
+      "moves": 531,
+      "fitness": -0.9725767195767195
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 146,
+      "after": 147,
+      "gain": 1,
+      "moves": 533,
+      "fitness": -0.9804697236919461
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 2,
+      "before": 147,
+      "after": 148,
+      "gain": 1,
+      "moves": 548,
+      "fitness": -0.9880799529688419
+    }
+  ],
+  "elapsed_seconds": 325.06519187499725,
+  "esa_verified": true
+}

@@ -1,0 +1,19 @@
+{
+  "version": "V5.16",
+  "phase": "construction",
+  "case": "ISS",
+  "seed": 5161,
+  "checkpoint_used": false,
+  "initial_correct": 22,
+  "correct": 132,
+  "total": 148,
+  "cubes_gained": 110,
+  "remaining": 16,
+  "accuracy": 89.1891891891892,
+  "moves": 383,
+  "max_commands": 6000,
+  "fitness": -0.8646848912404468,
+  "construction_seconds": 2.042265296000096,
+  "elapsed_seconds": 2.5968549069998517,
+  "esa_verified": true
+}

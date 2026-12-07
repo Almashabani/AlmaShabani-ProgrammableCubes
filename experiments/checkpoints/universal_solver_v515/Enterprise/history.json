@@ -1,0 +1,136 @@
+[
+  {
+    "version": "V5.15",
+    "case": "Enterprise",
+    "seed": 5151,
+    "initial_correct": 1371,
+    "final_correct": 1374,
+    "total": 1472,
+    "cubes_gained": 3,
+    "initial_moves": 7516,
+    "final_moves": 7558,
+    "initial_fitness": -0.9002703912363067,
+    "final_fitness": -0.9028507668231612,
+    "accuracy": 93.34239130434783,
+    "elapsed_seconds": 871.5387109860003,
+    "placement_history": [
+      {
+        "profile": "mobility-first",
+        "pass": 1,
+        "targets": 3,
+        "expansions": 600,
+        "routes": 9,
+        "improvements": 1
+      },
+      {
+        "profile": "blocked-repair",
+        "pass": 1,
+        "targets": 10,
+        "expansions": 8123,
+        "routes": 16,
+        "improvements": 1
+      },
+      {
+        "profile": "topology-diversified",
+        "pass": 1,
+        "targets": 4,
+        "expansions": 546,
+        "routes": 55,
+        "improvements": 1
+      }
+    ],
+    "esa_verified": true
+  },
+  {
+    "version": "V5.15",
+    "case": "Enterprise",
+    "seed": 5152,
+    "initial_correct": 1374,
+    "final_correct": 1376,
+    "total": 1472,
+    "cubes_gained": 2,
+    "initial_moves": 7558,
+    "final_moves": 7577,
+    "initial_fitness": -0.9028507668231612,
+    "final_fitness": -0.9045839749608765,
+    "accuracy": 93.47826086956522,
+    "elapsed_seconds": 831.2291060009993,
+    "placement_history": [
+      {
+        "profile": "mobility-first-enhanced",
+        "pass": 1,
+        "targets": 15,
+        "expansions": 1654,
+        "routes": 200,
+        "improvements": 1
+      },
+      {
+        "profile": "topology-diversified",
+        "pass": 1,
+        "targets": 12,
+        "expansions": 2913,
+        "routes": 44,
+        "improvements": 1
+      },
+      {
+        "profile": "blocked-repair",
+        "pass": 1,
+        "targets": 10,
+        "expansions": 7912,
+        "routes": 23,
+        "improvements": 0
+      }
+    ],
+    "esa_verified": true
+  },
+  {
+    "version": "V5.15",
+    "case": "Enterprise",
+    "seed": 5153,
+    "initial_correct": 1376,
+    "final_correct": 1379,
+    "total": 1472,
+    "cubes_gained": 3,
+    "initial_moves": 7577,
+    "final_moves": 7624,
+    "initial_fitness": -0.9045839749608765,
+    "final_fitness": -0.907157151799687,
+    "accuracy": 93.6820652173913,
+    "elapsed_seconds": 983.800261981,
+    "placement_history": [
+      {
+        "profile": "fast-mobility",
+        "pass": 1,
+        "targets": 22,
+        "expansions": 1778,
+        "routes": 209,
+        "improvements": 1
+      },
+      {
+        "profile": "deep-blocked-repair",
+        "pass": 1,
+        "targets": 10,
+        "expansions": 11897,
+        "routes": 46,
+        "improvements": 0
+      },
+      {
+        "profile": "adaptive-mobility",
+        "pass": 1,
+        "targets": 2,
+        "expansions": 305,
+        "routes": 53,
+        "improvements": 1
+      },
+      {
+        "profile": "topology-diversified",
+        "pass": 1,
+        "targets": 6,
+        "expansions": 1014,
+        "routes": 128,
+        "improvements": 1
+      }
+    ],
+    "esa_verified": true
+  }
+]

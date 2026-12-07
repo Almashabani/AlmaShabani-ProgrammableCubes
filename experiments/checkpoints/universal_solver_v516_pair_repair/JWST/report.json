@@ -1,0 +1,129 @@
+{
+  "version": "V5.16",
+  "phase": "coordinated_pair_repair",
+  "case": "JWST",
+  "seed": 5165,
+  "historical_checkpoint_used": false,
+  "initial_correct": 143,
+  "starting_correct": 509,
+  "correct": 514,
+  "total": 643,
+  "cubes_gained": 5,
+  "remaining": 129,
+  "accuracy": 79.93779160186625,
+  "starting_moves": 1801,
+  "moves": 1839,
+  "starting_fitness": -0.7234219037037039,
+  "fitness": -0.7332409111111111,
+  "stats": {
+    "pair_improvements": 3,
+    "macro_improvements": 1,
+    "pair_cubes_gained": 3,
+    "macro_cubes_gained": 2,
+    "searched_pairs": 941,
+    "expanded_states": 2282542
+  },
+  "history": [
+    {
+      "profile": "fast-pair-search",
+      "pass": 1,
+      "seed": 5165,
+      "before": 509,
+      "pair_accepted": true,
+      "macro_accepted": true,
+      "searched_pairs": 60,
+      "expanded_states": 35844,
+      "after": 512
+    },
+    {
+      "profile": "fast-pair-search",
+      "pass": 2,
+      "seed": 5358,
+      "before": 512,
+      "pair_accepted": false,
+      "macro_accepted": false,
+      "searched_pairs": 60,
+      "expanded_states": 32192,
+      "after": 512
+    },
+    {
+      "profile": "fast-pair-search",
+      "pass": 3,
+      "seed": 5551,
+      "before": 512,
+      "pair_accepted": false,
+      "macro_accepted": false,
+      "searched_pairs": 60,
+      "expanded_states": 31977,
+      "after": 512
+    },
+    {
+      "profile": "deep-pair-search",
+      "pass": 1,
+      "seed": 5265,
+      "before": 512,
+      "pair_accepted": false,
+      "macro_accepted": false,
+      "searched_pairs": 100,
+      "expanded_states": 194852,
+      "after": 512
+    },
+    {
+      "profile": "deep-pair-search",
+      "pass": 2,
+      "seed": 5458,
+      "before": 512,
+      "pair_accepted": false,
+      "macro_accepted": false,
+      "searched_pairs": 100,
+      "expanded_states": 194606,
+      "after": 512
+    },
+    {
+      "profile": "deep-pair-search",
+      "pass": 3,
+      "seed": 5651,
+      "before": 512,
+      "pair_accepted": false,
+      "macro_accepted": false,
+      "searched_pairs": 100,
+      "expanded_states": 186329,
+      "after": 512
+    },
+    {
+      "profile": "extended-pair-search",
+      "pass": 1,
+      "seed": 5365,
+      "before": 512,
+      "pair_accepted": true,
+      "macro_accepted": false,
+      "searched_pairs": 160,
+      "expanded_states": 578672,
+      "after": 513
+    },
+    {
+      "profile": "extended-pair-search",
+      "pass": 2,
+      "seed": 5558,
+      "before": 513,
+      "pair_accepted": true,
+      "macro_accepted": false,
+      "searched_pairs": 160,
+      "expanded_states": 551888,
+      "after": 514
+    },
+    {
+      "profile": "extended-pair-search",
+      "pass": 3,
+      "seed": 5751,
+      "before": 514,
+      "pair_accepted": false,
+      "macro_accepted": false,
+      "searched_pairs": 141,
+      "expanded_states": 476182,
+      "after": 514
+    }
+  ],
+  "elapsed_seconds": 222.0588897510006,
+  "esa_verified": true
+}

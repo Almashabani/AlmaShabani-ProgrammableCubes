@@ -1,0 +1,26 @@
+[
+  {
+    "case": "ISS",
+    "seed": 5141,
+    "initial_correct": 148,
+    "final_correct": 148,
+    "total": 148,
+    "cubes_gained": 0,
+    "initial_moves": 485,
+    "final_moves": 485,
+    "initial_fitness": -0.9894503233392122,
+    "final_fitness": -0.9894503233392122,
+    "accuracy": 100.0,
+    "elapsed_seconds": 46.03143346799993,
+    "direct_placement": {},
+    "placement_history": [],
+    "command_optimization": {
+      "windows_tested": 325,
+      "local_searches": 325,
+      "replacements": 0,
+      "cycles_removed": 0,
+      "commands_saved": 0
+    },
+    "esa_verified": true
+  }
+]

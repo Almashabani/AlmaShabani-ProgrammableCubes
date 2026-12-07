@@ -1,0 +1,37 @@
+{
+  "version": "V5.16",
+  "phase": "adaptive_multipass",
+  "case": "JWST",
+  "seed": 5162,
+  "historical_checkpoint_used": false,
+  "initial_correct": 143,
+  "starting_correct": 478,
+  "correct": 478,
+  "total": 643,
+  "cubes_gained_phase2": 0,
+  "cubes_gained_from_scratch": 335,
+  "remaining": 165,
+  "accuracy": 74.33903576982893,
+  "starting_moves": 1542,
+  "moves": 1542,
+  "starting_fitness": -0.6626555111111111,
+  "fitness": -0.6626555111111111,
+  "elapsed_seconds": 22.547414077000212,
+  "esa_verified": true,
+  "history": [
+    {
+      "profile": "support-construction",
+      "before": 478,
+      "accepted": false,
+      "after": 478,
+      "elapsed_seconds": 0.9643409969994536
+    },
+    {
+      "profile": "balanced-continuation",
+      "before": 478,
+      "accepted": false,
+      "after": 478,
+      "elapsed_seconds": 0.9573296239996125
+    }
+  ]
+}

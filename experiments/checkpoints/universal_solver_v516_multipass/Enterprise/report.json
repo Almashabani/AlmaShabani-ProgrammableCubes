@@ -1,0 +1,39 @@
+{
+  "version": "V5.16",
+  "phase": "adaptive_multipass",
+  "case": "Enterprise",
+  "seed": 5162,
+  "historical_checkpoint_used": false,
+  "initial_correct": 336,
+  "starting_correct": 755,
+  "correct": 1218,
+  "total": 1472,
+  "cubes_gained_phase2": 463,
+  "cubes_gained_from_scratch": 882,
+  "remaining": 254,
+  "accuracy": 82.7445652173913,
+  "starting_moves": 818,
+  "moves": 3973,
+  "starting_fitness": -0.3676603129890455,
+  "fitness": -0.7706883255086073,
+  "elapsed_seconds": 666.5099868269999,
+  "esa_verified": true,
+  "history": [
+    {
+      "profile": "support-construction",
+      "before": 755,
+      "accepted": true,
+      "candidate_correct": 1218,
+      "candidate_fitness": -0.7706883255086073,
+      "after": 1218,
+      "elapsed_seconds": 585.1309459590002
+    },
+    {
+      "profile": "balanced-continuation",
+      "before": 1218,
+      "accepted": false,
+      "after": 1218,
+      "elapsed_seconds": 2.898705175000032
+    }
+  ]
+}

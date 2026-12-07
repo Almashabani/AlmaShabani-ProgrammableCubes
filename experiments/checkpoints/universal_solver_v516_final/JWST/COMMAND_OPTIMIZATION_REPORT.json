@@ -1,0 +1,25 @@
+{
+  "version": "V516",
+  "phase": "command_optimization",
+  "case": "JWST",
+  "seed": 5166,
+  "correct": 514,
+  "total": 643,
+  "starting_moves": 1839,
+  "moves": 1839,
+  "commands_saved": 0,
+  "reduction_percent": 0.0,
+  "starting_fitness": -0.7332409111111111,
+  "fitness": -0.7332409111111111,
+  "fitness_improvement": 0.0,
+  "same_final_configuration": true,
+  "elapsed_seconds": 133.50811274199987,
+  "stats": {
+    "windows_tested": 287,
+    "local_searches": 287,
+    "replacements": 0,
+    "cycles_removed": 0,
+    "commands_saved": 0
+  },
+  "esa_verified": true
+}

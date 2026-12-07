@@ -1,0 +1,20 @@
+{
+  "version": "Final Loop Erasure",
+  "algorithm": "Exact Loop Erasure",
+  "case": "JWST",
+  "source": "verified_gamma42/JWST/checkpoint.npz",
+  "total": 643,
+  "starting_correct": 608,
+  "correct": 608,
+  "starting_moves": 4551,
+  "moves": 4551,
+  "moves_saved": 0,
+  "loops_removed": 0,
+  "compression_percent": 0.0,
+  "starting_fitness": -0.9083237555555557,
+  "fitness": -0.9083237555555557,
+  "fitness_improvement": 0.0,
+  "final_state_identical": true,
+  "elapsed": 83.95367898699988,
+  "esa": "PASSED"
+}

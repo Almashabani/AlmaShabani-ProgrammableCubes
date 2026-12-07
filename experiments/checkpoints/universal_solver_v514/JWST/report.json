@@ -1,0 +1,10 @@
+{
+  "version": "V5.14",
+  "seed": 5144,
+  "case": "JWST",
+  "correct": 576,
+  "total": 643,
+  "moves": 3481,
+  "fitness": -0.8494201259259259,
+  "esa_verified": true
+}

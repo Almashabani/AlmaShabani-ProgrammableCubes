@@ -1,0 +1,16 @@
+[
+  {
+    "seed": 5121,
+    "completed": true,
+    "correct": 1367,
+    "moves": 7476,
+    "fitness": -0.896806854460094,
+    "statistics": {
+      "windows_tested": 25,
+      "local_searches": 25,
+      "replacements": 0,
+      "cycles_removed": 0,
+      "commands_saved": 0
+    }
+  }
+]

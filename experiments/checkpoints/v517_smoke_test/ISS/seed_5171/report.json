@@ -1,0 +1,100 @@
+{
+  "version": "V5.17",
+  "algorithm": "Adaptive Hybrid Solver",
+  "case": "ISS",
+  "seed": 5171,
+  "time_scale": 0.25,
+  "max_rounds": 1,
+  "historical_checkpoint_used": false,
+  "initial_correct": 22,
+  "correct": 139,
+  "total": 148,
+  "remaining": 9,
+  "accuracy": 93.91891891891892,
+  "cubes_gained": 117,
+  "moves": 447,
+  "max_commands": 6000,
+  "fitness": -0.9188483245149912,
+  "stats": {
+    "construction_gain": 111,
+    "topology_gain": 6,
+    "pair_gain": 0,
+    "macro_gain": 0,
+    "commands_saved": 2,
+    "pair_states_expanded": 367970,
+    "pairs_tested": 254,
+    "topology_expansions": 19084
+  },
+  "history": [
+    {
+      "method": "construction",
+      "before": 22,
+      "after": 133,
+      "gain": 111,
+      "moves": 395,
+      "fitness": -0.8723603762492652
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 133,
+      "after": 134,
+      "gain": 1,
+      "moves": 402,
+      "fitness": -0.8801446208112875
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 134,
+      "after": 135,
+      "gain": 1,
+      "moves": 409,
+      "fitness": -0.8879288653733097
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 135,
+      "after": 136,
+      "gain": 1,
+      "moves": 413,
+      "fitness": -0.8957783656672547
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 136,
+      "after": 137,
+      "gain": 1,
+      "moves": 426,
+      "fitness": -0.9034320987654321
+    },
+    {
+      "method": "topology",
+      "profile": "blocked",
+      "round": 1,
+      "before": 137,
+      "after": 138,
+      "gain": 1,
+      "moves": 435,
+      "fitness": -0.9111728395061729
+    },
+    {
+      "method": "topology",
+      "profile": "diversified",
+      "round": 1,
+      "before": 138,
+      "after": 139,
+      "gain": 1,
+      "moves": 449,
+      "fitness": -0.9188048206937096
+    }
+  ],
+  "elapsed_seconds": 92.82770515099764,
+  "esa_verified": true
+}

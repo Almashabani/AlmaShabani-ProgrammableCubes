@@ -1,0 +1,21 @@
+{
+  "version": "Final Path Compression",
+  "algorithm": "Local Path Replacement",
+  "case": "Enterprise",
+  "total": 1472,
+  "correct": 1446,
+  "starting_moves": 9938,
+  "moves": 9938,
+  "moves_saved": 0,
+  "starting_fitness": -0.9628044444444445,
+  "fitness": -0.9628044444444445,
+  "fitness_improvement": 0.0,
+  "statistics": {
+    "candidate_segments": 1086,
+    "bfs_attempts": 1086,
+    "bfs_expanded": 64207
+  },
+  "final_state_identical": true,
+  "elapsed": 172.77244701100062,
+  "esa": "PASSED"
+}

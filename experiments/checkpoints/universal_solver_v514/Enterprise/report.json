@@ -1,0 +1,10 @@
+{
+  "version": "V5.14",
+  "seed": 5144,
+  "case": "Enterprise",
+  "correct": 1371,
+  "total": 1472,
+  "moves": 7516,
+  "fitness": -0.9002703912363067,
+  "esa_verified": true
+}

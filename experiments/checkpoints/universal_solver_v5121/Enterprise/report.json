@@ -1,0 +1,8 @@
+{
+  "case": "Enterprise",
+  "correct": 1367,
+  "total": 1472,
+  "moves": 7476,
+  "fitness": -0.896806854460094,
+  "esa_verified": true
+}

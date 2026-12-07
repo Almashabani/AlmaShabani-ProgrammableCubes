@@ -1,0 +1,20 @@
+{
+  "version": "V5.16",
+  "phase": "adaptive_repair_continuation",
+  "case": "JWST",
+  "seed": 5164,
+  "historical_checkpoint_used": false,
+  "initial_correct": 143,
+  "starting_correct": 492,
+  "correct": 509,
+  "total": 643,
+  "cubes_gained": 17,
+  "remaining": 134,
+  "accuracy": 79.1601866251944,
+  "starting_moves": 1651,
+  "moves": 1801,
+  "starting_fitness": -0.6901363481481483,
+  "fitness": -0.7234219037037039,
+  "elapsed_seconds": 730.2364591919995,
+  "esa_verified": true
+}

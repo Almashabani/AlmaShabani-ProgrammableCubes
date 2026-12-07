@@ -1,0 +1,23 @@
+{
+  "version": "V4 Gamma.2",
+  "algorithm": "Local Path Replacement",
+  "case": "JWST",
+  "total": 643,
+  "correct": 607,
+  "starting_moves": 4545,
+  "moves": 4537,
+  "moves_saved": 8,
+  "starting_fitness": -0.9063523333333334,
+  "fitness": -0.906390437037037,
+  "fitness_improvement": 3.810370370360694e-05,
+  "statistics": {
+    "candidate_segments": 378,
+    "bfs_attempts": 378,
+    "bfs_expanded": 14908,
+    "successful_replacements": 8,
+    "commands_saved": 8
+  },
+  "final_state_identical": true,
+  "elapsed": 31.801611619999676,
+  "esa": "PASSED"
+}

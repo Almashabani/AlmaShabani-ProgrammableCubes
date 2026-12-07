@@ -1,0 +1,10 @@
+{
+  "version": "V516",
+  "phase": "command_optimization",
+  "case": "JWST",
+  "correct": 514,
+  "total": 643,
+  "moves": 1839,
+  "fitness": -0.7332409111111111,
+  "esa_verified": true
+}

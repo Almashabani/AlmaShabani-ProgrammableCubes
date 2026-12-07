@@ -1,0 +1,206 @@
+[
+  {
+    "version": "V5.15",
+    "case": "ISS",
+    "seed": 5163,
+    "initial_correct": 132,
+    "final_correct": 142,
+    "total": 148,
+    "cubes_gained": 10,
+    "initial_moves": 383,
+    "final_moves": 477,
+    "initial_fitness": -0.8646848912404468,
+    "final_fitness": -0.9420052910052908,
+    "accuracy": 95.94594594594595,
+    "elapsed_seconds": 135.8364185999999,
+    "placement_history": [
+      {
+        "profile": "mobility-repair",
+        "pass": 1,
+        "targets": 2,
+        "expansions": 877,
+        "routes": 183,
+        "improvements": 1
+      },
+      {
+        "profile": "mobility-repair",
+        "pass": 2,
+        "targets": 1,
+        "expansions": 21,
+        "routes": 2,
+        "improvements": 1
+      },
+      {
+        "profile": "mobility-repair",
+        "pass": 3,
+        "targets": 2,
+        "expansions": 1839,
+        "routes": 2,
+        "improvements": 1
+      },
+      {
+        "profile": "mobility-repair",
+        "pass": 4,
+        "targets": 4,
+        "expansions": 5766,
+        "routes": 242,
+        "improvements": 1
+      },
+      {
+        "profile": "mobility-repair",
+        "pass": 5,
+        "targets": 4,
+        "expansions": 5716,
+        "routes": 77,
+        "improvements": 1
+      },
+      {
+        "profile": "mobility-repair",
+        "pass": 6,
+        "targets": 1,
+        "expansions": 952,
+        "routes": 0,
+        "improvements": 0
+      },
+      {
+        "profile": "blocked-repair",
+        "pass": 1,
+        "targets": 1,
+        "expansions": 1,
+        "routes": 1,
+        "improvements": 1
+      },
+      {
+        "profile": "blocked-repair",
+        "pass": 2,
+        "targets": 5,
+        "expansions": 14679,
+        "routes": 65,
+        "improvements": 1
+      },
+      {
+        "profile": "blocked-repair",
+        "pass": 3,
+        "targets": 1,
+        "expansions": 3135,
+        "routes": 0,
+        "improvements": 0
+      },
+      {
+        "profile": "diversified-repair",
+        "pass": 1,
+        "targets": 1,
+        "expansions": 1,
+        "routes": 1,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-repair",
+        "pass": 2,
+        "targets": 3,
+        "expansions": 7802,
+        "routes": 45,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-repair",
+        "pass": 3,
+        "targets": 1,
+        "expansions": 3966,
+        "routes": 1,
+        "improvements": 1
+      },
+      {
+        "profile": "diversified-repair",
+        "pass": 4,
+        "targets": 3,
+        "expansions": 2827,
+        "routes": 358,
+        "improvements": 0
+      }
+    ],
+    "esa_verified": true
+  },
+  {
+    "version": "V5.15",
+    "case": "ISS",
+    "seed": 5164,
+    "initial_correct": 142,
+    "final_correct": 146,
+    "total": 148,
+    "cubes_gained": 4,
+    "initial_moves": 477,
+    "final_moves": 518,
+    "initial_fitness": -0.9420052910052908,
+    "final_fitness": -0.97285949441505,
+    "accuracy": 98.64864864864865,
+    "elapsed_seconds": 147.68174169900067,
+    "placement_history": [
+      {
+        "profile": "fast-mobility",
+        "pass": 1,
+        "targets": 5,
+        "expansions": 2724,
+        "routes": 285,
+        "improvements": 1
+      },
+      {
+        "profile": "fast-mobility",
+        "pass": 2,
+        "targets": 4,
+        "expansions": 2668,
+        "routes": 267,
+        "improvements": 0
+      },
+      {
+        "profile": "adaptive-mobility",
+        "pass": 1,
+        "targets": 4,
+        "expansions": 7142,
+        "routes": 445,
+        "improvements": 0
+      },
+      {
+        "profile": "deep-blocked-repair",
+        "pass": 1,
+        "targets": 1,
+        "expansions": 3614,
+        "routes": 31,
+        "improvements": 1
+      },
+      {
+        "profile": "deep-blocked-repair",
+        "pass": 2,
+        "targets": 3,
+        "expansions": 6161,
+        "routes": 496,
+        "improvements": 1
+      },
+      {
+        "profile": "deep-blocked-repair",
+        "pass": 3,
+        "targets": 2,
+        "expansions": 3328,
+        "routes": 400,
+        "improvements": 1
+      },
+      {
+        "profile": "deep-blocked-repair",
+        "pass": 4,
+        "targets": 1,
+        "expansions": 1434,
+        "routes": 47,
+        "improvements": 0
+      },
+      {
+        "profile": "topology-diversified",
+        "pass": 1,
+        "targets": 2,
+        "expansions": 2500,
+        "routes": 490,
+        "improvements": 0
+      }
+    ],
+    "esa_verified": true
+  }
+]

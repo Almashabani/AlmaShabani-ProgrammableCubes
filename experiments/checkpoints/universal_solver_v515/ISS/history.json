@@ -1,0 +1,19 @@
+[
+  {
+    "version": "V5.15",
+    "case": "ISS",
+    "seed": 5151,
+    "initial_correct": 148,
+    "final_correct": 148,
+    "total": 148,
+    "cubes_gained": 0,
+    "initial_moves": 485,
+    "final_moves": 485,
+    "initial_fitness": -0.9894503233392122,
+    "final_fitness": -0.9894503233392122,
+    "accuracy": 100.0,
+    "elapsed_seconds": 0.9976740429992788,
+    "placement_history": [],
+    "esa_verified": true
+  }
+]
