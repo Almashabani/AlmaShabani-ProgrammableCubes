@@ -1,0 +1,29 @@
+{
+    "version": "Universal V4 Recovery",
+    "saved_at": "2026-12-07T00:56:10.724680",
+    "records": [{
+            "case": "ISS",
+            "correct": 148,
+            "total": 148,
+            "moves": 485,
+            "fitness": -0.9894503233392122,
+            "esa": "PASSED"
+        },
+        {
+            "case": "JWST",
+            "correct": 607,
+            "total": 643,
+            "moves": 4561,
+            "fitness": -0.9062761259259258,
+            "esa": "PASSED"
+        },
+        {
+            "case": "Enterprise",
+            "correct": 1443,
+            "total": 1472,
+            "moves": 9800,
+            "fitness": -0.9603622848200314,
+            "esa": "PASSED"
+        }
+    ]
+}

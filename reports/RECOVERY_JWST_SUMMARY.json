@@ -1,0 +1,41 @@
+[{
+        "seed": 5211,
+        "correct": 586,
+        "moves": 3663,
+        "fitness": -0.8685532666666668,
+        "accuracy": 91.1353032659409,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5212,
+        "correct": 589,
+        "moves": 3724,
+        "fitness": -0.8742627259259259,
+        "accuracy": 91.60186625194402,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5213,
+        "correct": 589,
+        "moves": 3724,
+        "fitness": -0.8742627259259261,
+        "accuracy": 91.60186625194402,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5214,
+        "correct": 591,
+        "moves": 3784,
+        "fitness": -0.8779769481481481,
+        "accuracy": 91.91290824261276,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5215,
+        "correct": 595,
+        "moves": 3928,
+        "fitness": -0.8852910814814815,
+        "accuracy": 92.53499222395023,
+        "esa_verification": "PASSED"
+    }
+]

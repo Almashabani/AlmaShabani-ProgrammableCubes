@@ -1,0 +1,81 @@
+[{
+        "seed": 5216,
+        "correct": 598,
+        "moves": 4013,
+        "fitness": -0.8908862296296297,
+        "accuracy": 93.00155520995334,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5217,
+        "correct": 599,
+        "moves": 4048,
+        "fitness": -0.8927195259259261,
+        "accuracy": 93.15707620528771,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5218,
+        "correct": 600,
+        "moves": 4076,
+        "fitness": -0.894586162962963,
+        "accuracy": 93.31259720062208,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5219,
+        "correct": 602,
+        "moves": 4167,
+        "fitness": -0.8981527333333333,
+        "accuracy": 93.62363919129082,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5220,
+        "correct": 602,
+        "moves": 4167,
+        "fitness": -0.8981527333333335,
+        "accuracy": 93.62363919129082,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5221,
+        "correct": 602,
+        "moves": 4167,
+        "fitness": -0.8981527333333335,
+        "accuracy": 93.62363919129082,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5222,
+        "correct": 602,
+        "moves": 4167,
+        "fitness": -0.8981527333333335,
+        "accuracy": 93.62363919129082,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5223,
+        "correct": 603,
+        "moves": 4242,
+        "fitness": -0.8997955111111113,
+        "accuracy": 93.77916018662519,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5224,
+        "correct": 604,
+        "moves": 4319,
+        "fitness": -0.901428762962963,
+        "accuracy": 93.93468118195956,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5225,
+        "correct": 604,
+        "moves": 4319,
+        "fitness": -0.901428762962963,
+        "accuracy": 93.93468118195956,
+        "esa_verification": "PASSED"
+    }
+]

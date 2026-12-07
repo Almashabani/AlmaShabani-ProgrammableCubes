@@ -1,0 +1,29 @@
+{
+    "version": "V4 Beta.3 - Dynamic Transport",
+    "case": "Enterprise",
+    "seed": 5401,
+    "correct": 1445,
+    "total": 1472,
+    "moves": 9949,
+    "fitness": -0.9619083255086073,
+    "accuracy": 98.16576086956522,
+    "statistics": {
+        "trials": 60,
+        "connectivity": 54,
+        "unblocked": 37,
+        "targeted_bfs_attempts": 37,
+        "bfs_expanded": 63285,
+        "no_route_found": 37,
+        "dynamic_helper_candidates": 11103,
+        "dynamic_helper_tests": 888,
+        "focus_reblocked": 33,
+        "dynamic_bfs_expanded": 1242836,
+        "dynamic_routes_found": 249,
+        "dynamic_transport_success": 37,
+        "dynamic_transport_moves": 499,
+        "reconstructions": 37,
+        "geometry": 6
+    },
+    "total_elapsed": 222.6835193809984,
+    "esa": "PASSED"
+}

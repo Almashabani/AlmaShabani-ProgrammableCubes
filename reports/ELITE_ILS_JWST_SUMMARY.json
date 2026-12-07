@@ -1,0 +1,3612 @@
+{
+    "version": "Elite ILS V3",
+    "case": "JWST",
+    "seed": 5225,
+    "starting_correct": 604,
+    "best_correct": 604,
+    "moves": 4319,
+    "fitness": -0.901428762962963,
+    "improvements": 0,
+    "alternatives_generated": 387,
+    "history": [{
+            "trial": 1,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 1,
+            "accepted": false
+        },
+        {
+            "trial": 2,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 2,
+            "accepted": false
+        },
+        {
+            "trial": 3,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 2,
+            "accepted": false
+        },
+        {
+            "trial": 4,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 3,
+            "accepted": false
+        },
+        {
+            "trial": 5,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 4,
+            "accepted": false
+        },
+        {
+            "trial": 6,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 5,
+            "accepted": false
+        },
+        {
+            "trial": 7,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 6,
+            "accepted": false
+        },
+        {
+            "trial": 8,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 7,
+            "accepted": false
+        },
+        {
+            "trial": 9,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 8,
+            "accepted": false
+        },
+        {
+            "trial": 10,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 9,
+            "accepted": false
+        },
+        {
+            "trial": 11,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 10,
+            "accepted": false
+        },
+        {
+            "trial": 12,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 11,
+            "accepted": false
+        },
+        {
+            "trial": 13,
+            "parent": "BEST",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 12,
+            "accepted": false
+        },
+        {
+            "trial": 14,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 603,
+            "best": 604,
+            "population": 13,
+            "accepted": false
+        },
+        {
+            "trial": 15,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 13,
+            "accepted": false
+        },
+        {
+            "trial": 16,
+            "parent": "BEST",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 14,
+            "accepted": false
+        },
+        {
+            "trial": 17,
+            "parent": "ELITE",
+            "strength": 7,
+            "candidate": 604,
+            "best": 604,
+            "population": 15,
+            "accepted": false
+        },
+        {
+            "trial": 18,
+            "parent": "ELITE",
+            "strength": 7,
+            "candidate": 604,
+            "best": 604,
+            "population": 16,
+            "accepted": false
+        },
+        {
+            "trial": 19,
+            "parent": "BEST",
+            "strength": 7,
+            "candidate": 604,
+            "best": 604,
+            "population": 17,
+            "accepted": false
+        },
+        {
+            "trial": 20,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 18,
+            "accepted": false
+        },
+        {
+            "trial": 21,
+            "parent": "BEST",
+            "strength": 8,
+            "candidate": 604,
+            "best": 604,
+            "population": 18,
+            "accepted": false
+        },
+        {
+            "trial": 22,
+            "parent": "ELITE",
+            "strength": 8,
+            "candidate": 604,
+            "best": 604,
+            "population": 19,
+            "accepted": false
+        },
+        {
+            "trial": 23,
+            "parent": "BEST",
+            "strength": 8,
+            "candidate": 604,
+            "best": 604,
+            "population": 20,
+            "accepted": false
+        },
+        {
+            "trial": 24,
+            "parent": "ELITE",
+            "strength": 8,
+            "candidate": 604,
+            "best": 604,
+            "population": 21,
+            "accepted": false
+        },
+        {
+            "trial": 25,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 22,
+            "accepted": false
+        },
+        {
+            "trial": 26,
+            "parent": "ELITE",
+            "strength": 9,
+            "candidate": 604,
+            "best": 604,
+            "population": 23,
+            "accepted": false
+        },
+        {
+            "trial": 27,
+            "parent": "ELITE",
+            "strength": 9,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 28,
+            "parent": "BEST",
+            "strength": 9,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 29,
+            "parent": "ELITE",
+            "strength": 10,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 30,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 31,
+            "parent": "ELITE",
+            "strength": 10,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 32,
+            "parent": "BEST",
+            "strength": 10,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 33,
+            "parent": "BEST",
+            "strength": 11,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 34,
+            "parent": "BEST",
+            "strength": 11,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 35,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 36,
+            "parent": "BEST",
+            "strength": 11,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 37,
+            "parent": "BEST",
+            "strength": 12,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 38,
+            "parent": "BEST",
+            "strength": 12,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 39,
+            "parent": "BEST",
+            "strength": 12,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 40,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 41,
+            "parent": "ELITE",
+            "strength": 13,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 42,
+            "parent": "ELITE",
+            "strength": 13,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 43,
+            "parent": "BEST",
+            "strength": 13,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 44,
+            "parent": "BEST",
+            "strength": 13,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 45,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 46,
+            "parent": "BEST",
+            "strength": 14,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 47,
+            "parent": "ELITE",
+            "strength": 14,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 48,
+            "parent": "ELITE",
+            "strength": 14,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 49,
+            "parent": "BEST",
+            "strength": 15,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 50,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 51,
+            "parent": "ELITE",
+            "strength": 15,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 52,
+            "parent": "ELITE",
+            "strength": 15,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 53,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 54,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 55,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 56,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 57,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 58,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 59,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 60,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 61,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 62,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 63,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 64,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 65,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 66,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 67,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 68,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 69,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 70,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 71,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 72,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 73,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 74,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 75,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 76,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 77,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 78,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 79,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 80,
+            "parent": "ELITE",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 81,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 82,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 83,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 84,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 85,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 86,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 87,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 88,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 89,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 90,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 91,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 92,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 93,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 94,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 95,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 96,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 97,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 98,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 99,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 100,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 101,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 102,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 103,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 104,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 105,
+            "parent": "BEST",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 106,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 107,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 108,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 109,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 110,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 111,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 112,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 113,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 114,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 115,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 116,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 117,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 118,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 119,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 120,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 121,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 122,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 123,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 124,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 125,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 126,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 127,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 128,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 129,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 130,
+            "parent": "BEST",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 131,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 132,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 133,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 134,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 135,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 136,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 602,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 137,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 138,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 139,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 140,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 141,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 142,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 143,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 602,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 144,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 145,
+            "parent": "ELITE",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 146,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 147,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 148,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 149,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 150,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 151,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 152,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 153,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 154,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 155,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 156,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 157,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 158,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 159,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 160,
+            "parent": "BEST",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 161,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 162,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 163,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 164,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 165,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 166,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 167,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 168,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 169,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 170,
+            "parent": "BEST",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 171,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 172,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 173,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 174,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 175,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 176,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 177,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 178,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 179,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 180,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 181,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 182,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 183,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 184,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 185,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 186,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 187,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 188,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 189,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 190,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 191,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 192,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 193,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 194,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 195,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 196,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 197,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 198,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 199,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 200,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 201,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 202,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 203,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 204,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 205,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 206,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 207,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 208,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 209,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 210,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 211,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 212,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 213,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 214,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 215,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 216,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 217,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 218,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 219,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 220,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 221,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 222,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 223,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 224,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 225,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 226,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 227,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 228,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 229,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 230,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 231,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 232,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 233,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 234,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 235,
+            "parent": "ELITE",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 236,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 237,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 238,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 239,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 240,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 241,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 242,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 243,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 244,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 245,
+            "parent": "BEST",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 246,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 247,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 248,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 249,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 250,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 251,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 252,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 253,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 254,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 255,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 256,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 257,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 258,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 259,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 260,
+            "parent": "BEST",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 261,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 262,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 263,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 264,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 265,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 266,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 267,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 268,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 269,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 270,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 271,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 272,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 273,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 274,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 275,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 276,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 277,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 278,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 279,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 280,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 281,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 282,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 283,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 284,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 285,
+            "parent": "ELITE",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 286,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 287,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 288,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 289,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 290,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 291,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 292,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 293,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 294,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 295,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 296,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 297,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 298,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 299,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 300,
+            "parent": "BEST",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 301,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 302,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 303,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 304,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 305,
+            "parent": "BEST",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 306,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 307,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 308,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 309,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 310,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 311,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 312,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 313,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 314,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 315,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 316,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 317,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 318,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 319,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 320,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 321,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 322,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 323,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 324,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 325,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 326,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 327,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 328,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 329,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 330,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 331,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 332,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 333,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 334,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 335,
+            "parent": "BEST",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 336,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 337,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 338,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 339,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 340,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 341,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 342,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 343,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 344,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 345,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 346,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 347,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 348,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 349,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 350,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 351,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 352,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 353,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 354,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 355,
+            "parent": "ELITE",
+            "strength": 5,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 356,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 357,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 358,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 359,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 360,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 361,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 362,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 363,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 364,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 365,
+            "parent": "ELITE",
+            "strength": 3,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 366,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 367,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 603,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 368,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 369,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 370,
+            "parent": "ELITE",
+            "strength": 6,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 371,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 372,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 373,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 374,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 375,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 376,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 377,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 378,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 379,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 380,
+            "parent": "BEST",
+            "strength": 3,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 381,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 382,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 383,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 384,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 385,
+            "parent": "ELITE",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 386,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 387,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 388,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 389,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 390,
+            "parent": "BEST",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 391,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 392,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 393,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 394,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 395,
+            "parent": "BEST",
+            "strength": 4,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 396,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 397,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 398,
+            "parent": "ELITE",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 399,
+            "parent": "BEST",
+            "strength": 16,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        },
+        {
+            "trial": 400,
+            "parent": "ELITE",
+            "strength": 2,
+            "candidate": 604,
+            "best": 604,
+            "population": 24,
+            "accepted": false
+        }
+    ]
+}

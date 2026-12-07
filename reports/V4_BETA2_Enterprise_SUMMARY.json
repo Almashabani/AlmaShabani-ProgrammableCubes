@@ -1,0 +1,23 @@
+{
+    "version": "V4 Beta.2 - Targeted Transport",
+    "case": "Enterprise",
+    "seed": 5401,
+    "correct": 1445,
+    "total": 1472,
+    "moves": 9949,
+    "fitness": -0.9619083255086073,
+    "accuracy": 98.16576086956522,
+    "statistics": {
+        "trials": 60,
+        "connectivity": 54,
+        "unblocked": 37,
+        "targeted_bfs_attempts": 37,
+        "bfs_expanded": 63287,
+        "no_route_found": 37,
+        "macro_fallback": 37,
+        "reconstructions": 37,
+        "geometry": 6
+    },
+    "total_elapsed": 149.26243451699884,
+    "esa": "PASSED"
+}

@@ -1,0 +1,33 @@
+{
+    "version": "Universal V4 Alpha",
+    "saved_at": "2026-12-07T13:09:01.459892",
+    "records": [{
+            "case": "ISS",
+            "correct": 148,
+            "total": 148,
+            "moves": 485,
+            "fitness": -0.9894503233392122,
+            "esa": "PASSED"
+        },
+        {
+            "case": "JWST",
+            "correct": 607,
+            "total": 643,
+            "moves": 4561,
+            "fitness": -0.9062761259259258,
+            "esa": "PASSED"
+        },
+        {
+            "case": "Enterprise",
+            "correct": 1445,
+            "total": 1472,
+            "moves": 9949,
+            "fitness": -0.9619083255086073,
+            "esa": "PASSED"
+        }
+    ],
+    "total_correct": 2200,
+    "total_cubes": 2263,
+    "total_moves": 14995,
+    "accuracy": 97.21608484312858
+}

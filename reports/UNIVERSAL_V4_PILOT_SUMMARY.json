@@ -1,0 +1,45 @@
+[{
+        "version": "V4 Alpha",
+        "case": "JWST",
+        "seed": 5226,
+        "correct": 605,
+        "total": 643,
+        "moves": 4345,
+        "fitness": -0.903304925925926,
+        "accuracy": 94.09020217729393,
+        "esa": "PASSED"
+    },
+    {
+        "version": "V4 Alpha",
+        "case": "JWST",
+        "seed": 5227,
+        "correct": 605,
+        "total": 643,
+        "moves": 4345,
+        "fitness": -0.903304925925926,
+        "accuracy": 94.09020217729393,
+        "esa": "PASSED"
+    },
+    {
+        "version": "V4 Alpha",
+        "case": "Enterprise",
+        "seed": 5236,
+        "correct": 1443,
+        "total": 1472,
+        "moves": 9800,
+        "fitness": -0.9603622848200314,
+        "accuracy": 98.02989130434783,
+        "esa": "PASSED"
+    },
+    {
+        "version": "V4 Alpha",
+        "case": "Enterprise",
+        "seed": 5237,
+        "correct": 1443,
+        "total": 1472,
+        "moves": 9800,
+        "fitness": -0.9603622848200314,
+        "accuracy": 98.02989130434783,
+        "esa": "PASSED"
+    }
+]

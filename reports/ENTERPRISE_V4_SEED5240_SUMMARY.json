@@ -1,0 +1,12 @@
+{
+    "case": "Enterprise",
+    "seed": 5240,
+    "starting_correct": 1445,
+    "correct": 1445,
+    "gain": 0,
+    "total": 1472,
+    "moves": 9949,
+    "fitness": -0.9619083255086073,
+    "accuracy": 98.16576086956522,
+    "esa": "PASSED"
+}

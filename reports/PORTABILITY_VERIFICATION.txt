@@ -1,0 +1,210 @@
+Python 3.13.5 / Linux
+Verification from /tmp (outside project working directory):
+ISS | 148 / 148 | Moves: 485 | Fitness: -0.9894503233392122 | PASSED
+JWST | 608 / 643 | Moves: 4551 | Fitness: -0.9083237555555557 | PASSED
+Enterprise | 1446 / 1472 | Moves: 9938 | Fitness: -0.9628044444444445 | PASSED
+ALL FINAL RESULTS VERIFIED
+
+Fresh ISS smoke test (seed 5171, time scale 0.001, one round):
+{
+  "version": "V5.17",
+  "algorithm": "Adaptive Hybrid Solver",
+  "case": "ISS",
+  "seed": 5171,
+  "time_scale": 0.001,
+  "max_rounds": 1,
+  "historical_checkpoint_used": false,
+  "initial_correct": 22,
+  "correct": 118,
+  "total": 148,
+  "remaining": 30,
+  "accuracy": 79.72972972972973,
+  "cubes_gained": 96,
+  "moves": 271,
+  "max_commands": 6000,
+  "fitness": -0.7560099941211053,
+  "stats": {
+    "construction_gain": 27,
+    "topology_gain": 1,
+    "pair_gain": 3,
+    "macro_gain": 65,
+    "commands_saved": 0,
+    "pair_states_expanded": 3129,
+    "pairs_tested": 144,
+    "topology_expansions": 704
+  },
+  "history": [
+    {
+      "method": "construction",
+      "before": 22,
+      "after": 35,
+      "gain": 13,
+      "moves": 19,
+      "fitness": -0.10276131687242795
+    },
+    {
+      "method": "construction",
+      "before": 35,
+      "after": 49,
+      "gain": 14,
+      "moves": 58,
+      "fitness": -0.21302410346854786
+    },
+    {
+      "method": "topology",
+      "profile": "mobility",
+      "round": 1,
+      "before": 49,
+      "after": 50,
+      "gain": 1,
+      "moves": 61,
+      "fitness": -0.2208953556731334
+    },
+    {
+      "method": "pair",
+      "before": 50,
+      "after": 51,
+      "gain": 1,
+      "moves": 62,
+      "fitness": -0.22881011169900053
+    },
+    {
+      "method": "macro",
+      "before": 51,
+      "after": 64,
+      "gain": 13,
+      "moves": 94,
+      "fitness": -0.3312886537330982
+    },
+    {
+      "method": "pair",
+      "before": 64,
+      "after": 65,
+      "gain": 1,
+      "moves": 96,
+      "fitness": -0.33918165784832455
+    },
+    {
+      "method": "macro",
+      "before": 65,
+      "after": 84,
+      "gain": 19,
+      "moves": 155,
+      "fitness": -0.48869194591416815
+    },
+    {
+      "method": "pair",
+      "before": 84,
+      "after": 85,
+      "gain": 1,
+      "moves": 157,
+      "fitness": -0.4965849500293945
+    },
+    {
+      "method": "macro",
+      "before": 85,
+      "after": 104,
+      "gain": 19,
+      "moves": 213,
+      "fitness": -0.6461604938271607
+    },
+    {
+      "method": "macro",
+      "before": 104,
+      "after": 118,
+      "gain": 14,
+      "moves": 271,
+      "fitness": -0.7560099941211053
+    }
+  ],
+  "elapsed_seconds": 3.5535458450000306,
+  "esa_verified": true
+}
+
+Compression ISS:
+
+============================================================
+GAMMA.1: ISS
+Checking: results | Commands: 485
+
+BASELINE
+Correct: 148
+Commands: 485
+Fitness: -0.9894503233392123
+Replaying full trajectory...
+
+=== COMPRESSION RESULT ===
+Loops found: 0
+Before: 485
+After: 485
+Commands saved: 0
+
+=== GAMMA.1 VERIFIED ===
+{
+  "version": "Final Loop Erasure",
+  "algorithm": "Exact Loop Erasure",
+  "case": "ISS",
+  "source": "results/ISS/checkpoint.npz",
+  "total": 148,
+  "starting_correct": 148,
+  "correct": 148,
+  "starting_moves": 485,
+  "moves": 485,
+  "moves_saved": 0,
+  "loops_removed": 0,
+  "compression_percent": 0.0,
+  "starting_fitness": -0.9894503233392123,
+  "fitness": -0.9894503233392122,
+  "fitness_improvement": -1.1102230246251565e-16,
+  "final_state_identical": true,
+  "elapsed": 1.7712205619999963,
+  "esa": "PASSED"
+}
+
+=== GAMMA.2: ISS ===
+Starting correct: 148
+Starting moves: 485
+Starting fitness: -0.9894503233392123
+Candidate segments: 96
+
+=== GAMMA.2 VERIFIED ===
+{
+  "version": "Final Path Compression",
+  "algorithm": "Local Path Replacement",
+  "case": "ISS",
+  "total": 148,
+  "correct": 148,
+  "starting_moves": 485,
+  "moves": 485,
+  "moves_saved": 0,
+  "starting_fitness": -0.9894503233392123,
+  "fitness": -0.9894503233392122,
+  "fitness_improvement": 0.0,
+  "statistics": {
+    "candidate_segments": 96,
+    "bfs_attempts": 96,
+    "bfs_expanded": 515
+  },
+  "final_state_identical": true,
+  "elapsed": 0.5528081420000035,
+  "esa": "PASSED"
+}
+
+Refinement JWST (0.01 s search budget):
+=== UNIVERSAL V4 GAMMA.4.2 - TTR ===
+Dataset: JWST
+Starting: 608 / 643
+Moves: 4551
+Trial 1/300 | Cube: 502 | Reason: geometry | Unblocked: NO | Helpers: 0 | Best: 608
+ELITE POPULATION SAVED: 0
+
+=== V4 GAMMA.4.2 FINAL SUMMARY ===
+Case: JWST
+Starting: 608
+Final: 608
+Gain: 0
+Moves: 4551
+Fitness: -0.9083237555555557
+Statistics: {'maximum_pool_size': 0, 'standard_focus_trials': 1, 'trials': 1, 'geometry': 1, 'pool_saves': 1, 'persistent_population': 0}
+Elapsed: 0.02292794199996706
+

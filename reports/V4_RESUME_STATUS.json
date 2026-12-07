@@ -1,0 +1,42 @@
+{
+    "version": "Universal V4 Alpha",
+    "records": [{
+            "case": "ISS",
+            "correct": 148,
+            "total": 148,
+            "moves": 485,
+            "fitness": -0.9894503233392122,
+            "accuracy": 100.0,
+            "elite_population": 0,
+            "esa": "PASSED"
+        },
+        {
+            "case": "JWST",
+            "correct": 607,
+            "total": 643,
+            "moves": 4561,
+            "fitness": -0.9062761259259258,
+            "accuracy": 94.40124416796267,
+            "elite_population": 48,
+            "esa": "PASSED"
+        },
+        {
+            "case": "Enterprise",
+            "correct": 1443,
+            "total": 1472,
+            "moves": 9800,
+            "fitness": -0.9603622848200314,
+            "accuracy": 98.02989130434783,
+            "elite_population": 24,
+            "esa": "PASSED"
+        }
+    ],
+    "next_seeds": {
+        "JWST": 5231,
+        "Enterprise": 5238
+    },
+    "total_correct": 2198,
+    "total_cubes": 2263,
+    "total_moves": 14846,
+    "accuracy": 97.12770658418029
+}

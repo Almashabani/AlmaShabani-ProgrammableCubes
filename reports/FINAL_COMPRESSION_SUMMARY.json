@@ -1,0 +1,40 @@
+[{
+        "case": "ISS",
+        "correct": 148,
+        "total": 148,
+        "accuracy": 100.0,
+        "starting_moves": 485,
+        "moves": 485,
+        "moves_saved": 0,
+        "loops_removed": 0,
+        "starting_fitness": -0.9894503233392123,
+        "fitness": -0.9894503233392122,
+        "esa": "PASSED"
+    },
+    {
+        "case": "JWST",
+        "correct": 608,
+        "total": 643,
+        "accuracy": 94.55676516329704,
+        "starting_moves": 4551,
+        "moves": 4551,
+        "moves_saved": 0,
+        "loops_removed": 0,
+        "starting_fitness": -0.9083237555555557,
+        "fitness": -0.9083237555555557,
+        "esa": "PASSED"
+    },
+    {
+        "case": "Enterprise",
+        "correct": 1446,
+        "total": 1472,
+        "accuracy": 98.2336956521739,
+        "starting_moves": 9938,
+        "moves": 9938,
+        "moves_saved": 0,
+        "loops_removed": 0,
+        "starting_fitness": -0.9628044444444445,
+        "fitness": -0.9628044444444445,
+        "esa": "PASSED"
+    }
+]

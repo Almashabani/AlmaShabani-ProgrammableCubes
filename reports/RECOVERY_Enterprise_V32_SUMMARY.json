@@ -1,0 +1,161 @@
+[{
+        "seed": 5216,
+        "correct": 1420,
+        "moves": 8723,
+        "fitness": -0.9416664162754304,
+        "accuracy": 96.46739130434783,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5217,
+        "correct": 1423,
+        "moves": 8853,
+        "fitness": -0.9441200938967137,
+        "accuracy": 96.6711956521739,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5218,
+        "correct": 1426,
+        "moves": 9008,
+        "fitness": -0.946537777777778,
+        "accuracy": 96.875,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5219,
+        "correct": 1430,
+        "moves": 9278,
+        "fitness": -0.9496701721439749,
+        "accuracy": 97.14673913043478,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5220,
+        "correct": 1430,
+        "moves": 9278,
+        "fitness": -0.949670172143975,
+        "accuracy": 97.14673913043478,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5221,
+        "correct": 1433,
+        "moves": 9415,
+        "fitness": -0.9521137715179968,
+        "accuracy": 97.35054347826087,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5222,
+        "correct": 1433,
+        "moves": 9415,
+        "fitness": -0.952113771517997,
+        "accuracy": 97.35054347826087,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5223,
+        "correct": 1433,
+        "moves": 9415,
+        "fitness": -0.952113771517997,
+        "accuracy": 97.35054347826087,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5224,
+        "correct": 1436,
+        "moves": 9535,
+        "fitness": -0.9545818466353677,
+        "accuracy": 97.55434782608695,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5225,
+        "correct": 1437,
+        "moves": 9568,
+        "fitness": -0.9554146165884195,
+        "accuracy": 97.62228260869566,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5226,
+        "correct": 1438,
+        "moves": 9600,
+        "fitness": -0.9562488262910799,
+        "accuracy": 97.69021739130434,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5227,
+        "correct": 1439,
+        "moves": 9652,
+        "fitness": -0.957054241001565,
+        "accuracy": 97.75815217391305,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5228,
+        "correct": 1441,
+        "moves": 9724,
+        "fitness": -0.9587111424100156,
+        "accuracy": 97.89402173913044,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5229,
+        "correct": 1441,
+        "moves": 9724,
+        "fitness": -0.9587111424100159,
+        "accuracy": 97.89402173913044,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5230,
+        "correct": 1441,
+        "moves": 9724,
+        "fitness": -0.9587111424100159,
+        "accuracy": 97.89402173913044,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5231,
+        "correct": 1441,
+        "moves": 9724,
+        "fitness": -0.9587111424100159,
+        "accuracy": 97.89402173913044,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5232,
+        "correct": 1442,
+        "moves": 9767,
+        "fitness": -0.9595295148669798,
+        "accuracy": 97.96195652173913,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5233,
+        "correct": 1442,
+        "moves": 9767,
+        "fitness": -0.9595295148669796,
+        "accuracy": 97.96195652173913,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5234,
+        "correct": 1442,
+        "moves": 9767,
+        "fitness": -0.9595295148669796,
+        "accuracy": 97.96195652173913,
+        "esa_verification": "PASSED"
+    },
+    {
+        "seed": 5235,
+        "correct": 1442,
+        "moves": 9767,
+        "fitness": -0.9595295148669796,
+        "accuracy": 97.96195652173913,
+        "esa_verification": "PASSED"
+    }
+]

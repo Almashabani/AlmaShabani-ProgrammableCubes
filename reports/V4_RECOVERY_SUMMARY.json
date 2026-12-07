@@ -1,0 +1,31 @@
+[{
+        "case": "JWST",
+        "seed": 5228,
+        "correct": 606,
+        "total": 643,
+        "moves": 4428,
+        "fitness": -0.9049096000000001,
+        "accuracy": 94.2457231726283,
+        "esa": "PASSED"
+    },
+    {
+        "case": "JWST",
+        "seed": 5229,
+        "correct": 606,
+        "total": 643,
+        "moves": 4428,
+        "fitness": -0.9049096000000001,
+        "accuracy": 94.2457231726283,
+        "esa": "PASSED"
+    },
+    {
+        "case": "JWST",
+        "seed": 5230,
+        "correct": 607,
+        "total": 643,
+        "moves": 4561,
+        "fitness": -0.9062761259259258,
+        "accuracy": 94.40124416796267,
+        "esa": "PASSED"
+    }
+]
