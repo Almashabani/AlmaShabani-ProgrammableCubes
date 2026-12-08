@@ -2,7 +2,7 @@
 
 ## Universal Hybrid Optimization Solver
 
-**Author:** Arlind Shabani
+**Author:** Alma Shabani
 
 **University:** University of Prishtina - FIEK
 
